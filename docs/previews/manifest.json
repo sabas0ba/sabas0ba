@@ -41,6 +41,12 @@
     "source": "screenshot",
     "updated_at": "2026-10-07T00:25:49Z"
   },
+  "nixos-config": {
+    "dark": "",
+    "file": "nixos-config.png",
+    "source": "screenshot",
+    "updated_at": "2026-11-28T15:57:33Z"
+  },
   "pages-style": {
     "dark": "pages-style-dark.png",
     "file": "pages-style.png",

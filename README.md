@@ -3,6 +3,8 @@
 mochimochi engineer. here are my hobby works:
 
 <!-- INDEX:START -->
+- **[nixos-config](https://github.com/sabas0ba/nixos-config)** · [pages](https://sabas0ba.github.io/nixos-config/) · <sub>2026-11-28</sub><br>
+  nixos environment
 - **[deco](https://github.com/sabas0ba/deco)** · [pages](https://sabas0ba.github.io/deco/) · <sub>2026-10-28</sub><br>
   A lightweight, VS Code-compatible text editor written in Rust. No Electron.
 - **[stone](https://github.com/sabas0ba/stone)** · [pages](https://sabas0ba.github.io/stone/) · <sub>2026-10-28</sub><br>
