@@ -3,6 +3,8 @@
 mochimochi engineer. here are my hobby works:
 
 <!-- INDEX:START -->
+- **[dev-trend-example](https://github.com/sabas0ba/dev-trend-example)** · [pages](https://sabas0ba.github.io/dev-trend-example/) · <sub>2026-12-12</sub><br>
+  Automation for development trend
 - **[nixos-config](https://github.com/sabas0ba/nixos-config)** · [pages](https://sabas0ba.github.io/nixos-config/) · <sub>2026-11-28</sub><br>
   nixos environment
 - **[deco](https://github.com/sabas0ba/deco)** · [pages](https://sabas0ba.github.io/deco/) · <sub>2026-10-28</sub><br>
