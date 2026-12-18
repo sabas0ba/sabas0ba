@@ -1,7 +1,8 @@
 name: Build repository index
 
-# Regenerates the README index section and docs/index.html from the public
-# repositories of the account that own this repository.
+# Regenerates the README index section, docs/index.html and the datasheet
+# pages under docs/datasheet/ from the public repositories of the account that
+# own this repository.
 #
 # Triggers:
 #   - push to main (immediate refresh on profile edits)
@@ -87,6 +88,13 @@ jobs:
             args+=(--refresh)
           fi
           python scripts/build_index.py "$OWNER" "${args[@]}"
+      # Datasheet pages read each repository's history with git, so this step
+      # needs only the search API from the token.
+      - name: Generate datasheet
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          OWNER: ${{ github.repository_owner }}
+        run: python scripts/build_datasheet.py "$OWNER" --tagline "mochimochi engineer" --out docs/datasheet
       - name: Commit changes if any
         run: |
           if [ -n "$(git status --porcelain README.md docs)" ]; then

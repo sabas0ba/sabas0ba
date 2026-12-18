@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="790" viewBox="0 0 880 790" role="img" aria-label="SABAS0BA-36 — Datasheet cover: pin configuration and electrical characteristics">
+<title>SABAS0BA-36 — Datasheet cover: pin configuration and electrical characteristics</title>
+<style>text{font-family:'Helvetica Neue', Helvetica, Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif} .m{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace}</style>
+<rect width="880" height="790" fill="#0d1117"/>
+<text x="36" y="38" font-size="14" fill="#e6edf3" font-weight="700">sabas0ba</text>
+<text x="844" y="38" font-size="14" fill="#e6edf3" class="m" font-weight="700" text-anchor="end">SABAS0BA-36</text>
+<text x="36" y="54" font-size="10" fill="#9ba4ae">github.com/sabas0ba</text>
+<text x="844" y="54" font-size="10" fill="#9ba4ae" class="m" text-anchor="end">SBVR-RSNX-36 – Rev. 2026.12.18</text>
+<line x1="36" y1="63" x2="844" y2="63" stroke="#e6edf3" stroke-width="2"/>
+<text x="36" y="112" font-size="34" fill="#e6edf3" class="m" font-weight="700">SABAS0BA-36</text>
+<text x="36" y="138" font-size="16" fill="#e6edf3">mochimochi engineer</text>
+<text x="36" y="158" font-size="12" fill="#9ba4ae">36 public repositories in a SOIC-16 package, 6 functional blocks</text>
+<line x1="36" y1="172" x2="844" y2="172" stroke="#3a414a" stroke-width="0.8"/>
+<text x="36" y="200" font-size="15" fill="#e6edf3" font-weight="700">1  Features</text>
+<text x="40" y="222" font-size="12" fill="#e6edf3">•</text>
+<text x="54" y="222" font-size="12" fill="#e6edf3">36 public repositories, 12 primary languages</text>
+<text x="40" y="241" font-size="12" fill="#e6edf3">•</text>
+<text x="54" y="241" font-size="12" fill="#e6edf3">3471 commits since Jul 2026</text>
+<text x="40" y="260" font-size="12" fill="#e6edf3">•</text>
+<text x="54" y="260" font-size="12" fill="#e6edf3">36 repositories active in that window</text>
+<text x="40" y="279" font-size="12" fill="#e6edf3">•</text>
+<text x="54" y="279" font-size="12" fill="#e6edf3">Primary language: Rust</text>
+<text x="40" y="298" font-size="12" fill="#e6edf3">•</text>
+<text x="54" y="298" font-size="12" fill="#e6edf3">Primary domain: VRChat</text>
+<text x="40" y="317" font-size="12" fill="#e6edf3">•</text>
+<text x="54" y="317" font-size="12" fill="#e6edf3">Nix environment bus (2 repositories)</text>
+<text x="36" y="350" font-size="15" fill="#e6edf3" font-weight="700">2  Applications</text>
+<text x="40" y="372" font-size="12" fill="#e6edf3">•</text>
+<text x="54" y="372" font-size="12" fill="#e6edf3">VRChat avatars, worlds and tooling (6)</text>
+<text x="40" y="391" font-size="12" fill="#e6edf3">•</text>
+<text x="54" y="391" font-size="12" fill="#e6edf3">Circuit boards, CAD and 3D printing (6)</text>
+<text x="40" y="410" font-size="12" fill="#e6edf3">•</text>
+<text x="54" y="410" font-size="12" fill="#e6edf3">Compilers and build systems (3)</text>
+<text x="40" y="429" font-size="12" fill="#e6edf3">•</text>
+<text x="54" y="429" font-size="12" fill="#e6edf3">CPU cores, emulators and FPGA (4)</text>
+<text x="40" y="448" font-size="12" fill="#e6edf3">•</text>
+<text x="54" y="448" font-size="12" fill="#e6edf3">Tools written in Rust (4)</text>
+<text x="40" y="467" font-size="12" fill="#e6edf3">•</text>
+<text x="54" y="467" font-size="12" fill="#e6edf3">Web and desktop utilities (11)</text>
+<text x="432" y="200" font-size="15" fill="#e6edf3" font-weight="700">3  Pin Configuration</text>
+<rect x="590" y="228" width="96" height="192" fill="none" stroke="#e6edf3" stroke-width="1.2"/>
+<path d="M 629 228 A 9 9 0 0 0 647 228" fill="none" stroke="#e6edf3" stroke-width="1" stroke-linejoin="miter"/>
+<circle cx="602" cy="240" r="3" fill="#e6edf3" stroke="#e6edf3" stroke-width="1"/>
+<text x="638" y="324" font-size="12" class="m" font-weight="700" fill="#e6edf3" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 638 324)">SABAS0BA-36</text>
+<rect x="574" y="244" width="16" height="6" fill="none" stroke="#e6edf3" stroke-width="1"/>
+<text x="568" y="251" font-size="10.5" fill="#e6edf3" class="m" text-anchor="end">stone</text>
+<text x="598" y="251" font-size="9" fill="#9ba4ae">1</text>
+<rect x="574" y="266" width="16" height="6" fill="none" stroke="#e6edf3" stroke-width="1"/>
+<text x="568" y="273" font-size="10.5" fill="#e6edf3" class="m" text-anchor="end">deco</text>
+<text x="598" y="273" font-size="9" fill="#9ba4ae">2</text>
+<rect x="574" y="288" width="16" height="6" fill="none" stroke="#e6edf3" stroke-width="1"/>
+<text x="568" y="295" font-size="10.5" fill="#e6edf3" class="m" text-anchor="end">kicad_skills</text>
+<text x="598" y="295" font-size="9" fill="#9ba4ae">3</text>
+<rect x="574" y="310" width="16" height="6" fill="none" stroke="#e6edf3" stroke-width="1"/>
+<text x="568" y="317" font-size="10.5" fill="#e6edf3" class="m" text-anchor="end">dowel</text>
+<text x="598" y="317" font-size="9" fill="#9ba4ae">4</text>
+<rect x="574" y="332" width="16" height="6" fill="none" stroke="#e6edf3" stroke-width="1"/>
+<text x="568" y="339" font-size="10.5" fill="#e6edf3" class="m" text-anchor="end">vrc_sabaprops</text>
+<text x="598" y="339" font-size="9" fill="#9ba4ae">5</text>
+<rect x="574" y="354" width="16" height="6" fill="none" stroke="#e6edf3" stroke-width="1"/>
+<text x="568" y="361" font-size="10.5" fill="#e6edf3" class="m" text-anchor="end">dotfiles</text>
+<text x="598" y="361" font-size="9" fill="#9ba4ae">6</text>
+<rect x="574" y="376" width="16" height="6" fill="none" stroke="#e6edf3" stroke-width="1"/>
+<text x="568" y="383" font-size="10.5" fill="#e6edf3" class="m" text-anchor="end">nixos-config</text>
+<text x="598" y="383" font-size="9" fill="#9ba4ae">7</text>
+<rect x="574" y="398" width="16" height="6" fill="none" stroke="#e6edf3" stroke-width="1"/>
+<text x="568" y="405" font-size="10.5" fill="#e6edf3" class="m" text-anchor="end">hello_veryl</text>
+<text x="598" y="405" font-size="9" fill="#9ba4ae">8</text>
+<rect x="686" y="398" width="16" height="6" fill="none" stroke="#e6edf3" stroke-width="1"/>
+<text x="708" y="405" font-size="10.5" fill="#e6edf3" class="m">vrc_sabashader</text>
+<text x="678" y="405" font-size="9" fill="#9ba4ae" text-anchor="end">9</text>
+<rect x="686" y="376" width="16" height="6" fill="none" stroke="#e6edf3" stroke-width="1"/>
+<text x="708" y="383" font-size="10.5" fill="#e6edf3" class="m">variscite</text>
+<text x="678" y="383" font-size="9" fill="#9ba4ae" text-anchor="end">10</text>
+<rect x="686" y="354" width="16" height="6" fill="none" stroke="#e6edf3" stroke-width="1"/>
+<text x="708" y="361" font-size="10.5" fill="#e6edf3" class="m">dowel_examples</text>
+<text x="678" y="361" font-size="9" fill="#9ba4ae" text-anchor="end">11</text>
+<rect x="686" y="332" width="16" height="6" fill="none" stroke="#e6edf3" stroke-width="1"/>
+<text x="708" y="339" font-size="10.5" fill="#e6edf3" class="m">my-stackchan</text>
+<text x="678" y="339" font-size="9" fill="#9ba4ae" text-anchor="end">12</text>
+<rect x="686" y="310" width="16" height="6" fill="none" stroke="#e6edf3" stroke-width="1"/>
+<text x="708" y="317" font-size="10.5" fill="#e6edf3" class="m">rv32mbt</text>
+<text x="678" y="317" font-size="9" fill="#9ba4ae" text-anchor="end">13</text>
+<rect x="686" y="288" width="16" height="6" fill="none" stroke="#e6edf3" stroke-width="1"/>
+<text x="708" y="295" font-size="10.5" fill="#e6edf3" class="m">printables</text>
+<text x="678" y="295" font-size="9" fill="#9ba4ae" text-anchor="end">14</text>
+<rect x="686" y="266" width="16" height="6" fill="none" stroke="#e6edf3" stroke-width="1"/>
+<text x="708" y="273" font-size="10.5" fill="#e6edf3" class="m">dev-trend</text>
+<text x="678" y="273" font-size="9" fill="#9ba4ae" text-anchor="end">15</text>
+<rect x="686" y="244" width="16" height="6" fill="none" stroke="#e6edf3" stroke-width="1"/>
+<text x="708" y="251" font-size="10.5" fill="#e6edf3" class="m">typedsolid</text>
+<text x="678" y="251" font-size="9" fill="#9ba4ae" text-anchor="end">16</text>
+<text x="638" y="438" font-size="11" fill="#9ba4ae" text-anchor="middle">Top view. One pin per repository, busiest first.</text>
+<text x="36" y="522" font-size="15" fill="#e6edf3" font-weight="700">4  Electrical Characteristics</text>
+<line x1="36" y1="544" x2="844" y2="544" stroke="#e6edf3" stroke-width="1.5"/>
+<text x="42" y="560" font-size="10.5" fill="#e6edf3" font-weight="700">PARAMETER</text>
+<text x="238" y="560" font-size="10.5" fill="#e6edf3" font-weight="700">SYMBOL</text>
+<text x="312" y="560" font-size="10.5" fill="#e6edf3" font-weight="700">TEST CONDITIONS</text>
+<text x="578" y="560" font-size="10.5" fill="#e6edf3" font-weight="700" text-anchor="end">MIN</text>
+<text x="636" y="560" font-size="10.5" fill="#e6edf3" font-weight="700" text-anchor="end">TYP</text>
+<text x="694" y="560" font-size="10.5" fill="#e6edf3" font-weight="700" text-anchor="end">MAX</text>
+<text x="706" y="560" font-size="10.5" fill="#e6edf3" font-weight="700">UNIT</text>
+<line x1="36" y1="566" x2="844" y2="566" stroke="#e6edf3" stroke-width="1"/>
+<text x="42" y="581" font-size="11" fill="#e6edf3">Public repositories</text>
+<text x="238" y="581" font-size="11" fill="#e6edf3">N<tspan baseline-shift="sub" font-size="70%">REPO</tspan></text>
+<text x="312" y="581" font-size="11" fill="#e6edf3">forks excluded</text>
+<text x="578" y="581" font-size="11" fill="#e6edf3" text-anchor="end">–</text>
+<text x="636" y="581" font-size="11" fill="#e6edf3" text-anchor="end">36</text>
+<text x="694" y="581" font-size="11" fill="#e6edf3" text-anchor="end">–</text>
+<text x="706" y="581" font-size="11" fill="#e6edf3">repos</text>
+<line x1="36" y1="588" x2="844" y2="588" stroke="#3a414a" stroke-width="0.8"/>
+<text x="42" y="603" font-size="11" fill="#e6edf3">Primary languages</text>
+<text x="238" y="603" font-size="11" fill="#e6edf3">N<tspan baseline-shift="sub" font-size="70%">LANG</tspan></text>
+<text x="312" y="603" font-size="11" fill="#e6edf3">one per repository</text>
+<text x="578" y="603" font-size="11" fill="#e6edf3" text-anchor="end">–</text>
+<text x="636" y="603" font-size="11" fill="#e6edf3" text-anchor="end">12</text>
+<text x="694" y="603" font-size="11" fill="#e6edf3" text-anchor="end">–</text>
+<text x="706" y="603" font-size="11" fill="#e6edf3">languages</text>
+<line x1="36" y1="610" x2="844" y2="610" stroke="#3a414a" stroke-width="0.8"/>
+<text x="42" y="625" font-size="11" fill="#e6edf3">Primary language share</text>
+<text x="238" y="625" font-size="11" fill="#e6edf3">η<tspan baseline-shift="sub" font-size="70%">RS</tspan></text>
+<text x="312" y="625" font-size="11" fill="#e6edf3">Rust, by repository</text>
+<text x="578" y="625" font-size="11" fill="#e6edf3" text-anchor="end">–</text>
+<text x="636" y="625" font-size="11" fill="#e6edf3" text-anchor="end">19.4</text>
+<text x="694" y="625" font-size="11" fill="#e6edf3" text-anchor="end">–</text>
+<text x="706" y="625" font-size="11" fill="#e6edf3">%</text>
+<line x1="36" y1="632" x2="844" y2="632" stroke="#3a414a" stroke-width="0.8"/>
+<text x="42" y="647" font-size="11" fill="#e6edf3">Commit rate</text>
+<text x="238" y="647" font-size="11" fill="#e6edf3">f<tspan baseline-shift="sub" font-size="70%">C</tspan></text>
+<text x="312" y="647" font-size="11" fill="#e6edf3">Jul 2026 – Dec 2026</text>
+<text x="578" y="647" font-size="11" fill="#e6edf3" text-anchor="end">101</text>
+<text x="636" y="647" font-size="11" fill="#e6edf3" text-anchor="end">511</text>
+<text x="694" y="647" font-size="11" fill="#e6edf3" text-anchor="end">1608</text>
+<text x="706" y="647" font-size="11" fill="#e6edf3">commits/mo</text>
+<line x1="36" y1="654" x2="844" y2="654" stroke="#3a414a" stroke-width="0.8"/>
+<text x="42" y="669" font-size="11" fill="#e6edf3">Active repositories</text>
+<text x="238" y="669" font-size="11" fill="#e6edf3">N<tspan baseline-shift="sub" font-size="70%">ACT</tspan></text>
+<text x="312" y="669" font-size="11" fill="#e6edf3">per month, same window</text>
+<text x="578" y="669" font-size="11" fill="#e6edf3" text-anchor="end">5</text>
+<text x="636" y="669" font-size="11" fill="#e6edf3" text-anchor="end">13.5</text>
+<text x="694" y="669" font-size="11" fill="#e6edf3" text-anchor="end">24</text>
+<text x="706" y="669" font-size="11" fill="#e6edf3">repos</text>
+<line x1="36" y1="676" x2="844" y2="676" stroke="#3a414a" stroke-width="0.8"/>
+<text x="42" y="691" font-size="11" fill="#e6edf3">Repository age</text>
+<text x="238" y="691" font-size="11" fill="#e6edf3">t<tspan baseline-shift="sub" font-size="70%">AGE</tspan></text>
+<text x="312" y="691" font-size="11" fill="#e6edf3">at 2026-12-18</text>
+<text x="578" y="691" font-size="11" fill="#e6edf3" text-anchor="end">20</text>
+<text x="636" y="691" font-size="11" fill="#e6edf3" text-anchor="end">129.5</text>
+<text x="694" y="691" font-size="11" fill="#e6edf3" text-anchor="end">152</text>
+<text x="706" y="691" font-size="11" fill="#e6edf3">days</text>
+<line x1="36" y1="698" x2="844" y2="698" stroke="#3a414a" stroke-width="0.8"/>
+<text x="42" y="713" font-size="11" fill="#e6edf3">Topics per repository</text>
+<text x="238" y="713" font-size="11" fill="#e6edf3">N<tspan baseline-shift="sub" font-size="70%">TOP</tspan></text>
+<text x="312" y="713" font-size="11" fill="#e6edf3">GitHub topics</text>
+<text x="578" y="713" font-size="11" fill="#e6edf3" text-anchor="end">0</text>
+<text x="636" y="713" font-size="11" fill="#e6edf3" text-anchor="end">3.5</text>
+<text x="694" y="713" font-size="11" fill="#e6edf3" text-anchor="end">7</text>
+<text x="706" y="713" font-size="11" fill="#e6edf3">topics</text>
+<line x1="36" y1="720" x2="844" y2="720" stroke="#e6edf3" stroke-width="1.5"/>
+<text x="36" y="738" font-size="10" fill="#9ba4ae">Commits are counted on each default branch; commits by bots are excluded. TYP is the median.</text>
+<line x1="36" y1="760" x2="844" y2="760" stroke="#e6edf3" stroke-width="1"/>
+<text x="36" y="776" font-size="10" fill="#9ba4ae">Drawn from public GitHub data as of 2026-12-18.</text>
+<text x="844" y="776" font-size="10" fill="#9ba4ae" text-anchor="end">Page 1 of 5</text>
+</svg>
