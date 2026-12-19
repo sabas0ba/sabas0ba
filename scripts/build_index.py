@@ -7,7 +7,8 @@ last update (newest first), and renders the result into two outputs:
 
 - a marker-delimited section inside ``README.md`` (for the profile page)
 - a static ``docs/index.html`` portfolio page (for GitHub Pages), with the
-  owner's avatar, a short profile line, and one card per project
+  owner's avatar, a short profile line, the datasheet pages written by
+  ``build_datasheet``, and one card per project
 
 A card's image is, in order of preference: a preview file shipped by the
 project repository (``docs/preview.gif`` and friends), an image captured from
@@ -36,6 +37,7 @@ from pathlib import Path
 from string import Template
 from typing import Iterable, Optional, Sequence
 
+import build_datasheet
 import capture_previews
 
 API_ROOT = "https://api.github.com"
@@ -49,6 +51,9 @@ README_END = "<!-- INDEX:END -->"
 # Where images captured from the projects' own pages are stored, relative to
 # the generated HTML page.
 DEFAULT_PREVIEW_DIR = "previews"
+
+# Where build_datasheet writes its pages, relative to the generated HTML page.
+DEFAULT_DATASHEET_DIR = "datasheet"
 
 # How many tags the filter bar offers. Beyond roughly this many the bar stops
 # reading as a set of controls and starts reading as a paragraph.
@@ -492,6 +497,21 @@ PAGE_TEMPLATE = Template("""\
       background: var(--line);
     }
 
+    /* Datasheet pages: one sheet per row, at most their drawn width. Each SVG
+       paints its own paper, so the frame only marks where a sheet ends. */
+    .datasheet { margin: 2.25rem 0 0; }
+    .datasheet .section { margin-top: 0; }
+    .sheets { display: flex; flex-direction: column; gap: 1.1rem; }
+    .sheet { margin: 0; }
+    .sheet picture { display: block; }
+    .sheet img {
+      display: block;
+      width: 100%;
+      max-width: 55rem;
+      height: auto;
+      border: 1px solid var(--line);
+    }
+
     .grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr));
@@ -607,7 +627,7 @@ $avatar_html    <div>
       <h1>$heading</h1>
 $tagline_html$profile_html    </div>
   </header>
-$tags_html  <main>
+$datasheet_html$tags_html  <main>
     <h2 class="section">$section_label</h2>
     <div class="grid">
 $body
@@ -709,6 +729,54 @@ def _render_tags(tags: Sequence[tuple[str, int]]) -> str:
     )
 
 
+def _render_datasheet(pages: Sequence[str], prefix: str) -> str:
+    """Render the datasheet pages as one sheet per row, or '' when none exist.
+
+    ``pages`` are page names as ``build_datasheet.PAGES`` spells them, in the
+    order to show; ``prefix`` is the directory holding their SVG files,
+    relative to the page. Each sheet switches to its dark variant with the
+    viewer's colour scheme, as the README does.
+    """
+    if not pages:
+        return ""
+    base = prefix.rstrip("/")
+    sheets = []
+    for index, name in enumerate(pages):
+        light = html.escape(f"{base}/{name}.svg", quote=True)
+        dark = html.escape(f"{base}/{name}-dark.svg", quote=True)
+        alt = html.escape(build_datasheet.TITLES.get(name, name), quote=True)
+        # The cover is in view on arrival; the rest load as they scroll in.
+        lazy = ' loading="lazy"' if index else ""
+        sheets.append(
+            '      <figure class="sheet"><picture>'
+            f'<source srcset="{dark}" media="(prefers-color-scheme: dark)">'
+            f'<img src="{light}" alt="{alt}"{lazy}>'
+            "</picture></figure>"
+        )
+    return (
+        '  <section class="datasheet">\n'
+        '    <h2 class="section">datasheet</h2>\n'
+        '    <div class="sheets">\n'
+        + "\n".join(sheets)
+        + "\n    </div>\n"
+        "  </section>\n"
+    )
+
+
+def find_datasheet_pages(directory: Path) -> list[str]:
+    """Return the datasheet pages present in ``directory``, in reading order.
+
+    A page counts only when both its light and dark files exist, so the page
+    never points the dark scheme at a missing image.
+    """
+    return [
+        name
+        for name in build_datasheet.PAGES
+        if (directory / f"{name}.svg").is_file()
+        and (directory / f"{name}-dark.svg").is_file()
+    ]
+
+
 def _chip(tag: str, count: Optional[int] = None) -> str:
     """Render one tag as a filter control, optionally with the number it selects."""
     number = f'<span class="n">{count}</span>' if count is not None else ""
@@ -757,6 +825,8 @@ def render_html(
     tagline: str = "",
     profile: Optional[Profile] = None,
     year: str = "",
+    datasheet_pages: Sequence[str] = (),
+    datasheet_prefix: str = DEFAULT_DATASHEET_DIR,
 ) -> str:
     """Render the projects as a standalone portfolio page.
 
@@ -764,7 +834,9 @@ def render_html(
     ``tagline`` is the one-line self-description shown under it, defaulting to
     the account's bio; ``profile`` supplies the avatar (and a display name, when
     the account sets one); ``year`` adds a copyright line naming the same person
-    as the heading. All dynamic values are HTML-escaped.
+    as the heading; ``datasheet_pages`` lists the datasheet pages to show
+    between the profile and the works, read from ``datasheet_prefix``. All
+    dynamic values are HTML-escaped.
     """
     body = (
         "\n".join(_render_card(r, i) for i, r in enumerate(repos))
@@ -799,6 +871,7 @@ def render_html(
         section_label=(
             f'works (<span class="count">{len(repos)}</span>)' if repos else "works"
         ),
+        datasheet_html=_render_datasheet(datasheet_pages, datasheet_prefix),
         tags_html=_render_tags(collect_tags(repos)),
         body=body,
         copyright_html=(
@@ -930,13 +1003,16 @@ def build(
     browser: Optional[str] = None,
     refresh: bool = False,
     settle: float = capture_previews.DEFAULT_SETTLE,
+    datasheet_dir: Optional[Path] = None,
 ) -> list[Repo]:
     """Fetch, transform, and write both outputs. Returns the sorted repo list.
 
     Card images come from three places, in order: a preview file shipped by the
     project repository, an image captured from its published page (see
     ``capture_previews``), and finally the monogram tile drawn by the page
-    itself.
+    itself. The HTML page also shows whichever datasheet pages
+    ``build_datasheet`` has written to ``datasheet_dir`` (default: beside the
+    page, in ``datasheet/``).
     """
     timestamp = now or datetime.now(timezone.utc)
     generated_at = timestamp.strftime("%Y-%m-%d %H:%M UTC")
@@ -955,6 +1031,7 @@ def build(
             url_prefix=_relative_prefix(directory, html_path.parent),
         )
     profile = fetch_profile(user, token=token)
+    sheets_dir = datasheet_dir or html_path.parent / DEFAULT_DATASHEET_DIR
 
     readme = readme_path.read_text(encoding="utf-8")
     readme_path.write_text(
@@ -970,6 +1047,8 @@ def build(
             tagline=tagline,
             profile=profile,
             year=timestamp.strftime("%Y"),
+            datasheet_pages=find_datasheet_pages(sheets_dir),
+            datasheet_prefix=_relative_prefix(sheets_dir, html_path.parent),
         ),
         encoding="utf-8",
     )
@@ -1021,6 +1100,13 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         help="Directory for captured card images (default: <html dir>/previews)",
     )
     parser.add_argument(
+        "--datasheet-dir",
+        type=Path,
+        default=None,
+        help="Directory holding the datasheet pages to show on the HTML page "
+        "(default: <html dir>/datasheet)",
+    )
+    parser.add_argument(
         "--browser",
         default=None,
         help="Chrome/Chromium executable used for screenshots (default: autodetect)",
@@ -1052,6 +1138,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
             browser=args.browser,
             refresh=args.refresh,
             settle=args.settle,
+            datasheet_dir=args.datasheet_dir,
         )
     except (urllib.error.URLError, ValueError, OSError) as exc:
         print(f"error: {exc}", file=sys.stderr)
