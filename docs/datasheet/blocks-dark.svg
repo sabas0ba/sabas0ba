@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="650" viewBox="0 0 880 650" role="img" aria-label="SABAS0BA-36 — Functional block diagram">
+<title>SABAS0BA-36 — Functional block diagram</title>
+<style>text{font-family:'Helvetica Neue', Helvetica, Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif} .m{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace}</style>
+<rect width="880" height="650" fill="#0d1117"/>
+<text x="36" y="38" font-size="14" fill="#e6edf3" font-weight="700">sabas0ba</text>
+<text x="844" y="38" font-size="14" fill="#e6edf3" class="m" font-weight="700" text-anchor="end">SABAS0BA-36</text>
+<text x="36" y="54" font-size="10" fill="#9ba4ae">github.com/sabas0ba</text>
+<text x="844" y="54" font-size="10" fill="#9ba4ae" class="m" text-anchor="end">SBVR-RSNX-36 – Rev. 2026.12.18</text>
+<line x1="36" y1="63" x2="844" y2="63" stroke="#e6edf3" stroke-width="2"/>
+<text x="36" y="92" font-size="15" fill="#e6edf3" font-weight="700">5  Functional Block Diagram</text>
+<rect x="36" y="124" width="240" height="150" fill="none" stroke="#e6edf3" stroke-width="1.2"/>
+<text x="46" y="143" font-size="13" fill="#e6edf3" font-weight="700">VRChat</text>
+<text x="266" y="143" font-size="12" fill="#e6edf3" class="m" font-weight="700" text-anchor="end">VR</text>
+<line x1="36" y1="152" x2="276" y2="152" stroke="#3a414a" stroke-width="0.8"/>
+<text x="46" y="168" font-size="11" fill="#e6edf3" class="m">vrc_sabaprops</text>
+<text x="46" y="184" font-size="11" fill="#e6edf3" class="m">vrc_sabashader</text>
+<text x="46" y="200" font-size="11" fill="#e6edf3" class="m">vr-dummy-headset</text>
+<text x="46" y="216" font-size="11" fill="#e6edf3" class="m">vrc_sabatools</text>
+<text x="46" y="232" font-size="11" fill="#e6edf3" class="m">vrc_sabaaccessory</text>
+<text x="46" y="248" font-size="11" fill="#e6edf3" class="m">test_vrc_sabax</text>
+<line x1="156" y1="274" x2="156" y2="314" stroke="#e6edf3" stroke-width="1.2"/>
+<line x1="151" y1="299" x2="161" y2="289" stroke="#e6edf3" stroke-width="1"/>
+<text x="165" y="298" font-size="10" fill="#e6edf3" class="m">6</text>
+<rect x="320" y="124" width="240" height="150" fill="none" stroke="#e6edf3" stroke-width="1.2"/>
+<text x="330" y="143" font-size="13" fill="#e6edf3" font-weight="700">PCB / CAD</text>
+<text x="550" y="143" font-size="12" fill="#e6edf3" class="m" font-weight="700" text-anchor="end">CD</text>
+<line x1="320" y1="152" x2="560" y2="152" stroke="#3a414a" stroke-width="0.8"/>
+<text x="330" y="168" font-size="11" fill="#e6edf3" class="m">kicad_skills</text>
+<text x="330" y="184" font-size="11" fill="#e6edf3" class="m">printables</text>
+<text x="330" y="200" font-size="11" fill="#e6edf3" class="m">typedsolid</text>
+<text x="330" y="216" font-size="11" fill="#e6edf3" class="m">stl-viewer</text>
+<text x="330" y="232" font-size="11" fill="#e6edf3" class="m">tang_nano_9k_case</text>
+<text x="330" y="248" font-size="11" fill="#e6edf3" class="m">tang_primer_20k_case</text>
+<line x1="440" y1="274" x2="440" y2="314" stroke="#e6edf3" stroke-width="1.2"/>
+<line x1="435" y1="299" x2="445" y2="289" stroke="#e6edf3" stroke-width="1"/>
+<text x="449" y="298" font-size="10" fill="#e6edf3" class="m">6</text>
+<rect x="604" y="124" width="240" height="150" fill="none" stroke="#e6edf3" stroke-width="1.2"/>
+<text x="614" y="143" font-size="13" fill="#e6edf3" font-weight="700">Compiler / Build</text>
+<text x="834" y="143" font-size="12" fill="#e6edf3" class="m" font-weight="700" text-anchor="end">CC</text>
+<line x1="604" y1="152" x2="844" y2="152" stroke="#3a414a" stroke-width="0.8"/>
+<text x="614" y="168" font-size="11" fill="#e6edf3" class="m">stone</text>
+<text x="614" y="184" font-size="11" fill="#e6edf3" class="m">dowel</text>
+<text x="614" y="200" font-size="11" fill="#e6edf3" class="m">dowel_examples</text>
+<line x1="724" y1="274" x2="724" y2="314" stroke="#e6edf3" stroke-width="1.2"/>
+<line x1="719" y1="299" x2="729" y2="289" stroke="#e6edf3" stroke-width="1"/>
+<text x="733" y="298" font-size="10" fill="#e6edf3" class="m">3</text>
+<rect x="36" y="366" width="240" height="166" fill="none" stroke="#e6edf3" stroke-width="1.2"/>
+<text x="46" y="385" font-size="13" fill="#e6edf3" font-weight="700">CPU / FPGA</text>
+<text x="266" y="385" font-size="12" fill="#e6edf3" class="m" font-weight="700" text-anchor="end">RV</text>
+<line x1="36" y1="394" x2="276" y2="394" stroke="#3a414a" stroke-width="0.8"/>
+<text x="46" y="410" font-size="11" fill="#e6edf3" class="m">hello_veryl</text>
+<text x="46" y="426" font-size="11" fill="#e6edf3" class="m">variscite</text>
+<text x="46" y="442" font-size="11" fill="#e6edf3" class="m">rv32mbt</text>
+<text x="46" y="458" font-size="11" fill="#e6edf3" class="m">vivado-container-suite</text>
+<line x1="156" y1="366" x2="156" y2="322" stroke="#e6edf3" stroke-width="1.2"/>
+<line x1="151" y1="349" x2="161" y2="339" stroke="#e6edf3" stroke-width="1"/>
+<text x="165" y="348" font-size="10" fill="#e6edf3" class="m">4</text>
+<rect x="320" y="366" width="240" height="166" fill="none" stroke="#e6edf3" stroke-width="1.2"/>
+<text x="330" y="385" font-size="13" fill="#e6edf3" font-weight="700">Rust tools</text>
+<text x="550" y="385" font-size="12" fill="#e6edf3" class="m" font-weight="700" text-anchor="end">RS</text>
+<line x1="320" y1="394" x2="560" y2="394" stroke="#3a414a" stroke-width="0.8"/>
+<text x="330" y="410" font-size="11" fill="#e6edf3" class="m">deco</text>
+<text x="330" y="426" font-size="11" fill="#e6edf3" class="m">my-stackchan</text>
+<text x="330" y="442" font-size="11" fill="#e6edf3" class="m">tig</text>
+<text x="330" y="458" font-size="11" fill="#e6edf3" class="m">rpi-provision</text>
+<line x1="440" y1="366" x2="440" y2="322" stroke="#e6edf3" stroke-width="1.2"/>
+<line x1="435" y1="349" x2="445" y2="339" stroke="#e6edf3" stroke-width="1"/>
+<text x="449" y="348" font-size="10" fill="#e6edf3" class="m">4</text>
+<rect x="604" y="366" width="240" height="166" fill="none" stroke="#e6edf3" stroke-width="1.2"/>
+<text x="614" y="385" font-size="13" fill="#e6edf3" font-weight="700">Utilities</text>
+<text x="834" y="385" font-size="12" fill="#e6edf3" class="m" font-weight="700" text-anchor="end">UT</text>
+<line x1="604" y1="394" x2="844" y2="394" stroke="#3a414a" stroke-width="0.8"/>
+<text x="614" y="410" font-size="11" fill="#e6edf3" class="m">dev-trend</text>
+<text x="614" y="426" font-size="11" fill="#e6edf3" class="m">sabas0ba</text>
+<text x="614" y="442" font-size="11" fill="#e6edf3" class="m">qemu_custom_dev</text>
+<text x="614" y="458" font-size="11" fill="#e6edf3" class="m">pages-style</text>
+<text x="614" y="474" font-size="11" fill="#e6edf3" class="m">hoshizora</text>
+<text x="614" y="490" font-size="11" fill="#e6edf3" class="m">easyfbt</text>
+<text x="614" y="506" font-size="11" fill="#9ba4ae">+5 more</text>
+<line x1="724" y1="366" x2="724" y2="322" stroke="#e6edf3" stroke-width="1.2"/>
+<line x1="719" y1="349" x2="729" y2="339" stroke="#e6edf3" stroke-width="1"/>
+<text x="733" y="348" font-size="10" fill="#e6edf3" class="m">11</text>
+<line x1="50" y1="314" x2="830" y2="314" stroke="#e6edf3" stroke-width="1.2"/>
+<line x1="50" y1="322" x2="830" y2="322" stroke="#e6edf3" stroke-width="1.2"/>
+<path d="M 50 308 L 36 318 L 50 328" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linejoin="miter"/>
+<path d="M 830 308 L 844 318 L 830 328" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linejoin="miter"/>
+<text x="582" y="306" font-size="11" fill="#e6edf3" class="m" font-weight="700" text-anchor="middle">NIX ENV BUS</text>
+<text x="582" y="340" font-size="10.5" fill="#9ba4ae" class="m" text-anchor="middle">dotfiles · nixos-config</text>
+<text x="440" y="562" font-size="11" fill="#9ba4ae" text-anchor="middle">Figure 5-1. Repositories grouped by domain; the number on each link is its width.</text>
+<text x="440" y="582" font-size="10" fill="#9ba4ae" text-anchor="middle">Grouping: by GitHub topics, checked in the order VRChat, PCB/CAD, Compiler/Build, CPU/FPGA, Nix;</text>
+<text x="440" y="596" font-size="10" fill="#9ba4ae" text-anchor="middle">then Rust by primary language; everything else is a Utility.</text>
+<line x1="36" y1="620" x2="844" y2="620" stroke="#e6edf3" stroke-width="1"/>
+<text x="36" y="636" font-size="10" fill="#9ba4ae">Drawn from public GitHub data as of 2026-12-18.</text>
+<text x="844" y="636" font-size="10" fill="#9ba4ae" text-anchor="end">Page 2 of 5</text>
+</svg>

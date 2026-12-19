@@ -1,5 +1,30 @@
 ## sabas0ba
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/datasheet/cover-dark.svg">
+  <img alt="Datasheet cover: part number, pin configuration and electrical characteristics" src="docs/datasheet/cover.svg">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/datasheet/blocks-dark.svg">
+  <img alt="Functional block diagram of the public repositories" src="docs/datasheet/blocks.svg">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/datasheet/timing-dark.svg">
+  <img alt="Timing diagram of monthly commit activity per repository" src="docs/datasheet/timing.svg">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/datasheet/ratings-dark.svg">
+  <img alt="Absolute maximum ratings: open issues, pull requests and peak commit rates" src="docs/datasheet/ratings.svg">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/datasheet/ordering-dark.svg">
+  <img alt="Ordering information: how the part number is built" src="docs/datasheet/ordering.svg">
+</picture>
+
 mochimochi engineer. here are my hobby works:
 
 <!-- INDEX:START -->

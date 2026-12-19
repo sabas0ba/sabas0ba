@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="441" viewBox="0 0 880 441" role="img" aria-label="SABAS0BA-36 — Absolute maximum ratings">
+<title>SABAS0BA-36 — Absolute maximum ratings</title>
+<style>text{font-family:'Helvetica Neue', Helvetica, Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif} .m{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace}</style>
+<rect width="880" height="441" fill="#ffffff"/>
+<text x="36" y="38" font-size="14" fill="#111111" font-weight="700">sabas0ba</text>
+<text x="844" y="38" font-size="14" fill="#111111" class="m" font-weight="700" text-anchor="end">SABAS0BA-36</text>
+<text x="36" y="54" font-size="10" fill="#5f6368">github.com/sabas0ba</text>
+<text x="844" y="54" font-size="10" fill="#5f6368" class="m" text-anchor="end">SBVR-RSNX-36 – Rev. 2026.12.18</text>
+<line x1="36" y1="63" x2="844" y2="63" stroke="#111111" stroke-width="2"/>
+<text x="36" y="92" font-size="15" fill="#111111" font-weight="700">7  Absolute Maximum Ratings</text>
+<text x="36" y="114" font-size="11" fill="#5f6368">Over the observation window, Jul 2026 – Dec 2026 (unless otherwise noted)⁽¹⁾</text>
+<line x1="36" y1="130" x2="844" y2="130" stroke="#111111" stroke-width="1.5"/>
+<text x="42" y="146" font-size="10.5" fill="#111111" font-weight="700">PARAMETER</text>
+<text x="422" y="146" font-size="10.5" fill="#111111" font-weight="700">SYMBOL</text>
+<text x="600" y="146" font-size="10.5" fill="#111111" font-weight="700" text-anchor="end">MIN</text>
+<text x="680" y="146" font-size="10.5" fill="#111111" font-weight="700" text-anchor="end">MAX</text>
+<text x="692" y="146" font-size="10.5" fill="#111111" font-weight="700">UNIT</text>
+<line x1="36" y1="152" x2="844" y2="152" stroke="#111111" stroke-width="1"/>
+<text x="42" y="167" font-size="11" fill="#111111">Concurrent projects (a commit in the last 30 days)</text>
+<text x="422" y="167" font-size="11" fill="#111111">N<tspan baseline-shift="sub" font-size="70%">PAR</tspan></text>
+<text x="600" y="167" font-size="11" fill="#111111" text-anchor="end">–</text>
+<text x="680" y="167" font-size="11" fill="#111111" text-anchor="end">14</text>
+<text x="692" y="167" font-size="11" fill="#111111">repos</text>
+<line x1="36" y1="174" x2="844" y2="174" stroke="#c8c8c8" stroke-width="0.8"/>
+<text x="42" y="189" font-size="11" fill="#111111">Open issues, public repositories</text>
+<text x="422" y="189" font-size="11" fill="#111111">I<tspan baseline-shift="sub" font-size="70%">OPEN</tspan></text>
+<text x="600" y="189" font-size="11" fill="#111111" text-anchor="end">–</text>
+<text x="680" y="189" font-size="11" fill="#111111" text-anchor="end">14</text>
+<text x="692" y="189" font-size="11" fill="#111111">issues</text>
+<line x1="36" y1="196" x2="844" y2="196" stroke="#c8c8c8" stroke-width="0.8"/>
+<text x="42" y="211" font-size="11" fill="#111111">Open pull requests, public repositories</text>
+<text x="422" y="211" font-size="11" fill="#111111">P<tspan baseline-shift="sub" font-size="70%">OPEN</tspan></text>
+<text x="600" y="211" font-size="11" fill="#111111" text-anchor="end">–</text>
+<text x="680" y="211" font-size="11" fill="#111111" text-anchor="end">9</text>
+<text x="692" y="211" font-size="11" fill="#111111">PRs</text>
+<line x1="36" y1="218" x2="844" y2="218" stroke="#c8c8c8" stroke-width="0.8"/>
+<text x="42" y="233" font-size="11" fill="#111111">Commits in one month, one repository⁽²⁾</text>
+<text x="422" y="233" font-size="11" fill="#111111">f<tspan baseline-shift="sub" font-size="70%">PEAK</tspan></text>
+<text x="600" y="233" font-size="11" fill="#111111" text-anchor="end">–</text>
+<text x="680" y="233" font-size="11" fill="#111111" text-anchor="end">327</text>
+<text x="692" y="233" font-size="11" fill="#111111">commits/mo</text>
+<line x1="36" y1="240" x2="844" y2="240" stroke="#c8c8c8" stroke-width="0.8"/>
+<text x="42" y="255" font-size="11" fill="#111111">Commits in one month, all repositories</text>
+<text x="422" y="255" font-size="11" fill="#111111">f<tspan baseline-shift="sub" font-size="70%">SUM</tspan></text>
+<text x="600" y="255" font-size="11" fill="#111111" text-anchor="end">101</text>
+<text x="680" y="255" font-size="11" fill="#111111" text-anchor="end">1608</text>
+<text x="692" y="255" font-size="11" fill="#111111">commits/mo</text>
+<line x1="36" y1="262" x2="844" y2="262" stroke="#c8c8c8" stroke-width="0.8"/>
+<text x="42" y="277" font-size="11" fill="#111111">Days since last push, per repository</text>
+<text x="422" y="277" font-size="11" fill="#111111">t<tspan baseline-shift="sub" font-size="70%">IDLE</tspan></text>
+<text x="600" y="277" font-size="11" fill="#111111" text-anchor="end">0</text>
+<text x="680" y="277" font-size="11" fill="#111111" text-anchor="end">151</text>
+<text x="692" y="277" font-size="11" fill="#111111">days</text>
+<line x1="36" y1="284" x2="844" y2="284" stroke="#c8c8c8" stroke-width="0.8"/>
+<text x="42" y="299" font-size="11" fill="#111111">Repositories without a description</text>
+<text x="422" y="299" font-size="11" fill="#111111">N<tspan baseline-shift="sub" font-size="70%">NODOC</tspan></text>
+<text x="600" y="299" font-size="11" fill="#111111" text-anchor="end">–</text>
+<text x="680" y="299" font-size="11" fill="#111111" text-anchor="end">1</text>
+<text x="692" y="299" font-size="11" fill="#111111">repos</text>
+<line x1="36" y1="306" x2="844" y2="306" stroke="#c8c8c8" stroke-width="0.8"/>
+<text x="42" y="321" font-size="11" fill="#111111">Stars received, all repositories</text>
+<text x="422" y="321" font-size="11" fill="#111111">S<tspan baseline-shift="sub" font-size="70%">TOT</tspan></text>
+<text x="600" y="321" font-size="11" fill="#111111" text-anchor="end">–</text>
+<text x="680" y="321" font-size="11" fill="#111111" text-anchor="end">3</text>
+<text x="692" y="321" font-size="11" fill="#111111">stars</text>
+<line x1="36" y1="328" x2="844" y2="328" stroke="#111111" stroke-width="1.5"/>
+<text x="36" y="350" font-size="10" fill="#5f6368">(1) Stresses beyond those listed may cause permanent damage to the maintainer. These are stress ratings only;</text>
+<text x="36" y="365" font-size="10" fill="#5f6368">     operation at these levels for extended periods is not implied. Open issues and PRs are counted as of the revision date.</text>
+<text x="36" y="380" font-size="10" fill="#5f6368">(2) Reached by stone in Aug 2026.</text>
+<line x1="36" y1="411" x2="844" y2="411" stroke="#111111" stroke-width="1"/>
+<text x="36" y="427" font-size="10" fill="#5f6368">Drawn from public GitHub data as of 2026-12-18.</text>
+<text x="844" y="427" font-size="10" fill="#5f6368" text-anchor="end">Page 4 of 5</text>
+</svg>

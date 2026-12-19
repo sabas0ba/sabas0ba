@@ -7,6 +7,7 @@ orchestration path with a fake fetch. Run with: python -m unittest discover -s s
 
 from __future__ import annotations
 
+import html
 import re
 import tempfile
 import unittest
@@ -693,6 +694,61 @@ class FetchProfileTest(unittest.TestCase):
         self.assertEqual(profile, bi.Profile(login="u"))
 
 
+class DatasheetSectionTest(unittest.TestCase):
+    def test_no_pages_no_section(self):
+        out = bi.render_html([], "t")
+        self.assertNotIn('class="datasheet"', out)
+        self.assertNotIn("$datasheet_html", out)
+
+    def test_pages_in_given_order_with_dark_variant(self):
+        out = bi.render_html([], "t", datasheet_pages=["cover", "timing"])
+        section = out.split('<section class="datasheet">')[1].split("</section>")[0]
+        self.assertLess(section.index("cover.svg"), section.index("timing.svg"))
+        self.assertIn(
+            '<source srcset="datasheet/cover-dark.svg" '
+            'media="(prefers-color-scheme: dark)">',
+            section,
+        )
+        self.assertIn('<img src="datasheet/cover.svg"', section)
+        self.assertEqual(section.count('<figure class="sheet">'), 2)
+
+    def test_only_the_cover_loads_eagerly(self):
+        out = bi.render_html([], "t", datasheet_pages=["cover", "blocks"])
+        cover = out.split('src="datasheet/cover.svg"')[1].split(">")[0]
+        blocks = out.split('src="datasheet/blocks.svg"')[1].split(">")[0]
+        self.assertNotIn("loading", cover)
+        self.assertIn('loading="lazy"', blocks)
+
+    def test_alt_text_comes_from_the_datasheet_titles(self):
+        out = bi.render_html([], "t", datasheet_pages=["ratings"])
+        alt = html.escape(bi.build_datasheet.TITLES["ratings"], quote=True)
+        self.assertIn(f'alt="{alt}"', out)
+
+    def test_section_sits_before_the_tags_and_works(self):
+        repos = [
+            bi.Repo("a", "", "https://a.example", "t", tags=("x",)),
+            bi.Repo("b", "", "https://b.example", "t", tags=("y",)),
+        ]
+        out = bi.render_html(repos, "t", datasheet_pages=["cover"])
+        self.assertLess(out.index('class="datasheet"'), out.index('class="tags"'))
+        self.assertLess(out.index('class="datasheet"'), out.index('class="grid"'))
+
+    def test_prefix_is_escaped(self):
+        out = bi.render_html([], "t", datasheet_pages=["cover"], datasheet_prefix='a"b/')
+        self.assertIn('src="a&quot;b/cover.svg"', out)
+
+    def test_find_pages_needs_both_variants(self):
+        with tempfile.TemporaryDirectory() as d:
+            directory = Path(d)
+            for name in ("cover.svg", "cover-dark.svg", "timing.svg", "ordering-dark.svg",
+                         "blocks-dark.svg", "blocks.svg"):
+                (directory / name).write_text("<svg/>", encoding="utf-8")
+            self.assertEqual(bi.find_datasheet_pages(directory), ["cover", "blocks"])
+
+    def test_find_pages_in_missing_directory(self):
+        self.assertEqual(bi.find_datasheet_pages(Path("/nonexistent/datasheet")), [])
+
+
 class BuildOrchestrationTest(unittest.TestCase):
     def setUp(self):
         patches = [
@@ -783,6 +839,35 @@ class BuildOrchestrationTest(unittest.TestCase):
             args, kwargs = capture.call_args
             self.assertEqual(args[1], Path(d) / "docs" / "previews")
             self.assertEqual(kwargs["url_prefix"], "previews")
+
+    def test_build_shows_datasheet_pages_beside_the_page(self):
+        with tempfile.TemporaryDirectory() as d:
+            readme = Path(d) / "README.md"
+            readme.write_text(f"{bi.README_START}\n{bi.README_END}", encoding="utf-8")
+            html_out = Path(d) / "docs" / "index.html"
+            sheets = Path(d) / "docs" / "datasheet"
+            sheets.mkdir(parents=True)
+            for name in ("cover.svg", "cover-dark.svg"):
+                (sheets / name).write_text("<svg/>", encoding="utf-8")
+            with mock.patch.object(bi, "fetch_repositories", return_value=[]):
+                bi.build("u", readme, html_out)
+            page = html_out.read_text(encoding="utf-8")
+            self.assertIn('<img src="datasheet/cover.svg"', page)
+            self.assertNotIn("timing.svg", page)
+
+    def test_build_takes_another_datasheet_dir(self):
+        with tempfile.TemporaryDirectory() as d:
+            readme = Path(d) / "README.md"
+            readme.write_text(f"{bi.README_START}\n{bi.README_END}", encoding="utf-8")
+            html_out = Path(d) / "site" / "index.html"
+            sheets = Path(d) / "sheets"
+            sheets.mkdir()
+            for name in ("ordering.svg", "ordering-dark.svg"):
+                (sheets / name).write_text("<svg/>", encoding="utf-8")
+            with mock.patch.object(bi, "fetch_repositories", return_value=[]):
+                bi.build("u", readme, html_out, datasheet_dir=sheets)
+            page = html_out.read_text(encoding="utf-8")
+            self.assertIn('<img src="../sheets/ordering.svg"', page)
 
     def test_build_can_skip_capture(self):
         with tempfile.TemporaryDirectory() as d:
