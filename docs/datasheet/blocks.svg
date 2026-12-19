@@ -5,7 +5,7 @@
 <text x="36" y="38" font-size="14" fill="#111111" font-weight="700">sabas0ba</text>
 <text x="844" y="38" font-size="14" fill="#111111" class="m" font-weight="700" text-anchor="end">SABAS0BA-36</text>
 <text x="36" y="54" font-size="10" fill="#5f6368">github.com/sabas0ba</text>
-<text x="844" y="54" font-size="10" fill="#5f6368" class="m" text-anchor="end">SBVR-RSNX-36 – Rev. 2026.12.18</text>
+<text x="844" y="54" font-size="10" fill="#5f6368" class="m" text-anchor="end">SBVR-RSNX-36 – Rev. 2026.12.19</text>
 <line x1="36" y1="63" x2="844" y2="63" stroke="#111111" stroke-width="2"/>
 <text x="36" y="92" font-size="15" fill="#111111" font-weight="700">5  Functional Block Diagram</text>
 <rect x="36" y="124" width="240" height="150" fill="none" stroke="#111111" stroke-width="1.2"/>
@@ -90,6 +90,6 @@
 <text x="440" y="582" font-size="10" fill="#5f6368" text-anchor="middle">Grouping: by GitHub topics, checked in the order VRChat, PCB/CAD, Compiler/Build, CPU/FPGA, Nix;</text>
 <text x="440" y="596" font-size="10" fill="#5f6368" text-anchor="middle">then Rust by primary language; everything else is a Utility.</text>
 <line x1="36" y1="620" x2="844" y2="620" stroke="#111111" stroke-width="1"/>
-<text x="36" y="636" font-size="10" fill="#5f6368">Drawn from public GitHub data as of 2026-12-18.</text>
+<text x="36" y="636" font-size="10" fill="#5f6368">Drawn from public GitHub data as of 2026-12-19.</text>
 <text x="844" y="636" font-size="10" fill="#5f6368" text-anchor="end">Page 2 of 5</text>
 </svg>

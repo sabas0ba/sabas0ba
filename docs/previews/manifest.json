@@ -5,6 +5,12 @@
     "source": "screenshot",
     "updated_at": "2026-10-28T00:10:07Z"
   },
+  "dev-trend": {
+    "dark": "dev-trend-dark.png",
+    "file": "dev-trend.png",
+    "source": "screenshot",
+    "updated_at": "2026-12-13T05:05:33Z"
+  },
   "dev-trend-example": {
     "dark": "dev-trend-example-dark.png",
     "file": "dev-trend-example.png",

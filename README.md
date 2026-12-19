@@ -28,6 +28,8 @@
 mochimochi engineer. here are my hobby works:
 
 <!-- INDEX:START -->
+- **[dev-trend](https://github.com/sabas0ba/dev-trend)** · [pages](https://sabas0ba.github.io/dev-trend-example/) · <sub>2026-12-13</sub><br>
+  Repository trendind viewer
 - **[dev-trend-example](https://github.com/sabas0ba/dev-trend-example)** · [pages](https://sabas0ba.github.io/dev-trend-example/) · <sub>2026-12-12</sub><br>
   Automation for development trend
 - **[nixos-config](https://github.com/sabas0ba/nixos-config)** · [pages](https://sabas0ba.github.io/nixos-config/) · <sub>2026-11-28</sub><br>
