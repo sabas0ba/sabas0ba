@@ -694,59 +694,118 @@ class FetchProfileTest(unittest.TestCase):
         self.assertEqual(profile, bi.Profile(login="u"))
 
 
+SVG_LIGHT = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 10"><text>light</text></svg>'
+SVG_DARK = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 10"><text>dark</text></svg>'
+
+
+def sheet(name: str) -> "bi.DatasheetPage":
+    return bi.DatasheetPage(name, SVG_LIGHT.replace("light", f"{name} light"),
+                            SVG_DARK.replace("dark", f"{name} dark"))
+
+
+def write_sheets(directory: Path, *files: str) -> None:
+    directory.mkdir(parents=True, exist_ok=True)
+    for name in files:
+        markup = SVG_DARK if name.endswith("-dark.svg") else SVG_LIGHT
+        (directory / name).write_text(markup, encoding="utf-8")
+
+
 class DatasheetSectionTest(unittest.TestCase):
     def test_no_pages_no_section(self):
         out = bi.render_html([], "t")
         self.assertNotIn('class="datasheet"', out)
         self.assertNotIn("$datasheet_html", out)
 
-    def test_pages_in_given_order_with_dark_variant(self):
-        out = bi.render_html([], "t", datasheet_pages=["cover", "timing"])
+    def test_pages_are_inlined_in_order_with_both_schemes(self):
+        out = bi.render_html([], "t", datasheet=[sheet("cover"), sheet("timing")])
         section = out.split('<section class="datasheet">')[1].split("</section>")[0]
-        self.assertLess(section.index("cover.svg"), section.index("timing.svg"))
+        self.assertLess(section.index("cover light"), section.index("timing light"))
+        self.assertIn('<div class="scheme-light"><svg', section)
+        self.assertIn('<div class="scheme-dark"><svg', section)
+        self.assertIn("cover dark", section)
+        self.assertEqual(section.count('<figure class="sheet"'), 2)
+        self.assertNotIn("<img", section)
+
+    def test_only_the_matching_scheme_is_shown(self):
+        out = bi.render_html([], "t", datasheet=[sheet("cover")])
+        self.assertIn(".sheet .scheme-light { display: none; }", out)
         self.assertIn(
-            '<source srcset="datasheet/cover-dark.svg" '
-            'media="(prefers-color-scheme: dark)">',
-            section,
+            "@media (prefers-color-scheme: light) {\n"
+            "      .sheet .scheme-light { display: block; }\n"
+            "      .sheet .scheme-dark { display: none; }\n"
+            "    }",
+            out,
         )
-        self.assertIn('<img src="datasheet/cover.svg"', section)
-        self.assertEqual(section.count('<figure class="sheet">'), 2)
 
-    def test_only_the_cover_loads_eagerly(self):
-        out = bi.render_html([], "t", datasheet_pages=["cover", "blocks"])
-        cover = out.split('src="datasheet/cover.svg"')[1].split(">")[0]
-        blocks = out.split('src="datasheet/blocks.svg"')[1].split(">")[0]
-        self.assertNotIn("loading", cover)
-        self.assertIn('loading="lazy"', blocks)
-
-    def test_alt_text_comes_from_the_datasheet_titles(self):
-        out = bi.render_html([], "t", datasheet_pages=["ratings"])
-        alt = html.escape(bi.build_datasheet.TITLES["ratings"], quote=True)
-        self.assertIn(f'alt="{alt}"', out)
+    def test_label_comes_from_the_datasheet_titles(self):
+        out = bi.render_html([], "t", datasheet=[sheet("ratings")])
+        label = html.escape(bi.build_datasheet.TITLES["ratings"], quote=True)
+        self.assertIn(f'<figure class="sheet" aria-label="{label}">', out)
 
     def test_section_sits_before_the_tags_and_works(self):
         repos = [
             bi.Repo("a", "", "https://a.example", "t", tags=("x",)),
             bi.Repo("b", "", "https://b.example", "t", tags=("y",)),
         ]
-        out = bi.render_html(repos, "t", datasheet_pages=["cover"])
+        out = bi.render_html(repos, "t", datasheet=[sheet("cover")])
         self.assertLess(out.index('class="datasheet"'), out.index('class="tags"'))
         self.assertLess(out.index('class="datasheet"'), out.index('class="grid"'))
 
-    def test_prefix_is_escaped(self):
-        out = bi.render_html([], "t", datasheet_pages=["cover"], datasheet_prefix='a"b/')
-        self.assertIn('src="a&quot;b/cover.svg"', out)
-
-    def test_find_pages_needs_both_variants(self):
+    def test_load_needs_both_variants(self):
         with tempfile.TemporaryDirectory() as d:
             directory = Path(d)
-            for name in ("cover.svg", "cover-dark.svg", "timing.svg", "ordering-dark.svg",
-                         "blocks-dark.svg", "blocks.svg"):
-                (directory / name).write_text("<svg/>", encoding="utf-8")
-            self.assertEqual(bi.find_datasheet_pages(directory), ["cover", "blocks"])
+            write_sheets(directory, "cover.svg", "cover-dark.svg", "timing.svg",
+                         "ordering-dark.svg", "blocks-dark.svg", "blocks.svg")
+            pages = bi.load_datasheet_pages(directory)
+            self.assertEqual([p.name for p in pages], ["cover", "blocks"])
+            self.assertIn("light", pages[0].light)
+            self.assertIn("dark", pages[0].dark)
 
-    def test_find_pages_in_missing_directory(self):
-        self.assertEqual(bi.find_datasheet_pages(Path("/nonexistent/datasheet")), [])
+    def test_load_from_missing_directory(self):
+        self.assertEqual(bi.load_datasheet_pages(Path("/nonexistent/datasheet")), [])
+
+    def test_the_generated_pages_pass_the_check(self):
+        for name, markup in bi.build_datasheet.render_all(_datasheet_source()).items():
+            with self.subTest(page=name):
+                self.assertTrue(bi.check_svg(markup, name).startswith("<svg"))
+
+
+class CheckSvgTest(unittest.TestCase):
+    def test_drops_the_xml_declaration(self):
+        out = bi.check_svg('<?xml version="1.0"?>\n' + SVG_LIGHT)
+        self.assertTrue(out.startswith("<svg"))
+
+    def test_keeps_https_and_in_page_links(self):
+        for href in ("https://github.com/u/r", "#top"):
+            with self.subTest(href=href):
+                markup = SVG_LIGHT.replace("<text>", f'<a href="{href}"><text>').replace(
+                    "</text>", "</text></a>")
+                bi.check_svg(markup)
+
+    def test_refuses_what_could_run(self):
+        cases = {
+            "script": SVG_LIGHT.replace("<text>", "<script>alert(1)</script><text>"),
+            "foreign": SVG_LIGHT.replace(
+                "<text>", '<foreignObject><div xmlns="http://www.w3.org/1999/xhtml"/>'
+                "</foreignObject><text>"),
+            "handler": SVG_LIGHT.replace("<text>", '<text onclick="alert(1)">'),
+            "link": SVG_LIGHT.replace("<text>", '<a href="javascript:alert(1)"><text>').replace(
+                "</text>", "</text></a>"),
+            "not svg": "<html/>",
+            "broken": "<svg",
+        }
+        for label, markup in cases.items():
+            with self.subTest(case=label), self.assertRaises(ValueError):
+                bi.check_svg(markup)
+
+
+def _datasheet_source():
+    ds = bi.build_datasheet
+    repo = ds.Repo(name="stone", language="Rust", topics=("compiler",),
+                   created_at="2026-07-01T00:00:00Z", pushed_at="2026-12-01T00:00:00Z")
+    stamp = datetime(2026, 12, 1, tzinfo=timezone.utc)
+    activity = {"stone": ds.Activity(monthly={"2026-12": 3}, last_commit=stamp)}
+    return ds.Source("u", "", stamp, (repo,), activity, 0, 0)
 
 
 class BuildOrchestrationTest(unittest.TestCase):
@@ -845,15 +904,12 @@ class BuildOrchestrationTest(unittest.TestCase):
             readme = Path(d) / "README.md"
             readme.write_text(f"{bi.README_START}\n{bi.README_END}", encoding="utf-8")
             html_out = Path(d) / "docs" / "index.html"
-            sheets = Path(d) / "docs" / "datasheet"
-            sheets.mkdir(parents=True)
-            for name in ("cover.svg", "cover-dark.svg"):
-                (sheets / name).write_text("<svg/>", encoding="utf-8")
+            write_sheets(Path(d) / "docs" / "datasheet", "cover.svg", "cover-dark.svg")
             with mock.patch.object(bi, "fetch_repositories", return_value=[]):
                 bi.build("u", readme, html_out)
             page = html_out.read_text(encoding="utf-8")
-            self.assertIn('<img src="datasheet/cover.svg"', page)
-            self.assertNotIn("timing.svg", page)
+            self.assertEqual(page.count('<figure class="sheet"'), 1)
+            self.assertIn('<div class="scheme-light"><svg', page)
 
     def test_build_takes_another_datasheet_dir(self):
         with tempfile.TemporaryDirectory() as d:
@@ -861,13 +917,24 @@ class BuildOrchestrationTest(unittest.TestCase):
             readme.write_text(f"{bi.README_START}\n{bi.README_END}", encoding="utf-8")
             html_out = Path(d) / "site" / "index.html"
             sheets = Path(d) / "sheets"
-            sheets.mkdir()
-            for name in ("ordering.svg", "ordering-dark.svg"):
-                (sheets / name).write_text("<svg/>", encoding="utf-8")
+            write_sheets(sheets, "ordering.svg", "ordering-dark.svg")
             with mock.patch.object(bi, "fetch_repositories", return_value=[]):
                 bi.build("u", readme, html_out, datasheet_dir=sheets)
             page = html_out.read_text(encoding="utf-8")
-            self.assertIn('<img src="../sheets/ordering.svg"', page)
+            label = html.escape(bi.build_datasheet.TITLES["ordering"], quote=True)
+            self.assertIn(f'aria-label="{label}"', page)
+
+    def test_build_fails_on_an_unsafe_page(self):
+        with tempfile.TemporaryDirectory() as d:
+            readme = Path(d) / "README.md"
+            readme.write_text(f"{bi.README_START}\n{bi.README_END}", encoding="utf-8")
+            sheets = Path(d) / "docs" / "datasheet"
+            write_sheets(sheets, "cover-dark.svg")
+            (sheets / "cover.svg").write_text(
+                SVG_LIGHT.replace("<text>", "<script/><text>"), encoding="utf-8")
+            with mock.patch.object(bi, "fetch_repositories", return_value=[]), \
+                    self.assertRaises(ValueError):
+                bi.build("u", readme, Path(d) / "docs" / "index.html")
 
     def test_build_can_skip_capture(self):
         with tempfile.TemporaryDirectory() as d:

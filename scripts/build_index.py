@@ -36,6 +36,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from string import Template
 from typing import Iterable, Optional, Sequence
+from xml.etree import ElementTree
 
 import build_datasheet
 import capture_previews
@@ -503,14 +504,22 @@ PAGE_TEMPLATE = Template("""\
     .datasheet .section { margin-top: 0; }
     .sheets { display: flex; flex-direction: column; gap: 1.1rem; }
     .sheet { margin: 0; }
-    .sheet picture { display: block; }
-    .sheet img {
+    .sheet svg {
       display: block;
       width: 100%;
       max-width: 55rem;
       height: auto;
       border: 1px solid var(--line);
     }
+    /* Both schemes are in the page; the hidden one is out of the tab order
+       and the accessibility tree as well as out of sight. */
+    .sheet .scheme-light { display: none; }
+    @media (prefers-color-scheme: light) {
+      .sheet .scheme-light { display: block; }
+      .sheet .scheme-dark { display: none; }
+    }
+    /* The repository names in a sheet are links; show it on hover. */
+    .sheet a:hover text { text-decoration: underline; }
 
     .grid {
       display: grid;
@@ -729,29 +738,92 @@ def _render_tags(tags: Sequence[tuple[str, int]]) -> str:
     )
 
 
-def _render_datasheet(pages: Sequence[str], prefix: str) -> str:
-    """Render the datasheet pages as one sheet per row, or '' when none exist.
+@dataclass(frozen=True)
+class DatasheetPage:
+    """One datasheet page as SVG markup, in both colour schemes."""
 
-    ``pages`` are page names as ``build_datasheet.PAGES`` spells them, in the
-    order to show; ``prefix`` is the directory holding their SVG files,
-    relative to the page. Each sheet switches to its dark variant with the
-    viewer's colour scheme, as the README does.
+    name: str
+    light: str
+    dark: str
+
+
+# Elements and link targets an inlined page may not carry. The pages come from
+# build_datasheet, which writes none of these; the check keeps a page that
+# does from running anything inside the portfolio.
+_SVG_NS = "{http://www.w3.org/2000/svg}"
+_FORBIDDEN_SVG_ELEMENTS = {"script", "foreignObject", "iframe", "object", "embed"}
+_ALLOWED_LINK_PREFIXES = ("https://", "#")
+
+
+def check_svg(markup: str, source: str = "SVG") -> str:
+    """Return ``markup`` ready to inline into the page, or raise ValueError.
+
+    The root must be an ``<svg>`` element; scripts, event-handler attributes
+    and links other than https or in-page ones are refused. An XML
+    declaration, which is not allowed inside HTML, is dropped.
+    """
+    text = markup.strip()
+    if text.startswith("<?xml"):
+        text = text[text.index("?>") + 2 :].lstrip()
+    try:
+        root = ElementTree.fromstring(text)
+    except ElementTree.ParseError as exc:
+        raise ValueError(f"{source}: not well-formed SVG ({exc})") from exc
+    if root.tag != f"{_SVG_NS}svg":
+        raise ValueError(f"{source}: root element is not <svg>")
+    for element in root.iter():
+        local = element.tag.rsplit("}", 1)[-1]
+        if local in _FORBIDDEN_SVG_ELEMENTS:
+            raise ValueError(f"{source}: <{local}> is not allowed")
+        for name, value in element.attrib.items():
+            attr = name.rsplit("}", 1)[-1]
+            if attr.lower().startswith("on"):
+                raise ValueError(f"{source}: event handler {attr} is not allowed")
+            if attr == "href" and not value.startswith(_ALLOWED_LINK_PREFIXES):
+                raise ValueError(f"{source}: link {value!r} is not allowed")
+    return text
+
+
+def load_datasheet_pages(directory: Path) -> list[DatasheetPage]:
+    """Read the datasheet pages in ``directory``, in reading order.
+
+    A page counts only when both its light and dark files exist, so the dark
+    scheme never shows a blank sheet. Each file is checked with ``check_svg``.
+    """
+    pages = []
+    for name in build_datasheet.PAGES:
+        light_path = directory / f"{name}.svg"
+        dark_path = directory / f"{name}-dark.svg"
+        if not (light_path.is_file() and dark_path.is_file()):
+            continue
+        pages.append(
+            DatasheetPage(
+                name,
+                check_svg(light_path.read_text(encoding="utf-8"), str(light_path)),
+                check_svg(dark_path.read_text(encoding="utf-8"), str(dark_path)),
+            )
+        )
+    return pages
+
+
+def _render_datasheet(pages: Sequence[DatasheetPage]) -> str:
+    """Render the datasheet pages inline, one sheet per row, or '' for none.
+
+    The SVG is written into the page rather than loaded through ``<img>``, so
+    its text can be selected and its repository names work as links. Both
+    colour schemes are written; the stylesheet shows the one that matches the
+    viewer's.
     """
     if not pages:
         return ""
-    base = prefix.rstrip("/")
     sheets = []
-    for index, name in enumerate(pages):
-        light = html.escape(f"{base}/{name}.svg", quote=True)
-        dark = html.escape(f"{base}/{name}-dark.svg", quote=True)
-        alt = html.escape(build_datasheet.TITLES.get(name, name), quote=True)
-        # The cover is in view on arrival; the rest load as they scroll in.
-        lazy = ' loading="lazy"' if index else ""
+    for page in pages:
+        label = html.escape(build_datasheet.TITLES.get(page.name, page.name), quote=True)
         sheets.append(
-            '      <figure class="sheet"><picture>'
-            f'<source srcset="{dark}" media="(prefers-color-scheme: dark)">'
-            f'<img src="{light}" alt="{alt}"{lazy}>'
-            "</picture></figure>"
+            f'      <figure class="sheet" aria-label="{label}">\n'
+            f'        <div class="scheme-light">{page.light}</div>\n'
+            f'        <div class="scheme-dark">{page.dark}</div>\n'
+            "      </figure>"
         )
     return (
         '  <section class="datasheet">\n'
@@ -761,20 +833,6 @@ def _render_datasheet(pages: Sequence[str], prefix: str) -> str:
         + "\n    </div>\n"
         "  </section>\n"
     )
-
-
-def find_datasheet_pages(directory: Path) -> list[str]:
-    """Return the datasheet pages present in ``directory``, in reading order.
-
-    A page counts only when both its light and dark files exist, so the page
-    never points the dark scheme at a missing image.
-    """
-    return [
-        name
-        for name in build_datasheet.PAGES
-        if (directory / f"{name}.svg").is_file()
-        and (directory / f"{name}-dark.svg").is_file()
-    ]
 
 
 def _chip(tag: str, count: Optional[int] = None) -> str:
@@ -825,8 +883,7 @@ def render_html(
     tagline: str = "",
     profile: Optional[Profile] = None,
     year: str = "",
-    datasheet_pages: Sequence[str] = (),
-    datasheet_prefix: str = DEFAULT_DATASHEET_DIR,
+    datasheet: Sequence[DatasheetPage] = (),
 ) -> str:
     """Render the projects as a standalone portfolio page.
 
@@ -834,8 +891,8 @@ def render_html(
     ``tagline`` is the one-line self-description shown under it, defaulting to
     the account's bio; ``profile`` supplies the avatar (and a display name, when
     the account sets one); ``year`` adds a copyright line naming the same person
-    as the heading; ``datasheet_pages`` lists the datasheet pages to show
-    between the profile and the works, read from ``datasheet_prefix``. All
+    as the heading; ``datasheet`` holds the datasheet pages to show between the
+    profile and the works, inlined as they are (see ``check_svg``). All other
     dynamic values are HTML-escaped.
     """
     body = (
@@ -871,7 +928,7 @@ def render_html(
         section_label=(
             f'works (<span class="count">{len(repos)}</span>)' if repos else "works"
         ),
-        datasheet_html=_render_datasheet(datasheet_pages, datasheet_prefix),
+        datasheet_html=_render_datasheet(datasheet),
         tags_html=_render_tags(collect_tags(repos)),
         body=body,
         copyright_html=(
@@ -1047,8 +1104,7 @@ def build(
             tagline=tagline,
             profile=profile,
             year=timestamp.strftime("%Y"),
-            datasheet_pages=find_datasheet_pages(sheets_dir),
-            datasheet_prefix=_relative_prefix(sheets_dir, html_path.parent),
+            datasheet=load_datasheet_pages(sheets_dir),
         ),
         encoding="utf-8",
     )
