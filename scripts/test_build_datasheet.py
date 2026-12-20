@@ -240,6 +240,36 @@ class RenderTest(unittest.TestCase):
             ET.fromstring(text)
             self.assertNotIn("<b>&x", text)
 
+    def test_repository_names_link_to_github(self):
+        def links(page: str) -> dict[str, str]:
+            root = ET.fromstring(self.pages[page])
+            return {"".join(a.itertext()): a.get("href") for a in root.iter(f"{SVG}a")}
+
+        owner = sample_source().owner
+        for page in ("cover.svg", "blocks.svg", "timing.svg", "timing-dark.svg"):
+            with self.subTest(page=page):
+                self.assertEqual(links(page)["stone"], f"https://github.com/{owner}/stone")
+        self.assertEqual(links("cover.svg")[f"github.com/{owner}"],
+                         f"https://github.com/{owner}")
+
+    def test_style_rules_are_scoped_to_the_page(self):
+        for name, text in self.pages.items():
+            with self.subTest(page=name):
+                root = ET.fromstring(text)
+                self.assertEqual(root.get("class"), ds.ROOT_CLASS)
+                self.assertEqual(root.get("role"), "group")
+                style = "".join(next(root.iter(f"{SVG}style")).itertext())
+                for rule in style.split("}"):
+                    if rule.strip():
+                        self.assertTrue(rule.strip().startswith(f".{ds.ROOT_CLASS} "), rule)
+
+    def test_link_targets_are_escaped(self):
+        hostile = source([ds.Repo(name='a"b', description="")],
+                         {'a"b': ["2026-12-01T00:00:00"]})
+        root = ET.fromstring(ds.render_all(hostile)["timing.svg"])
+        hrefs = [a.get("href") for a in root.iter(f"{SVG}a")]
+        self.assertIn('https://github.com/sabas0ba/a"b', hrefs)
+
     def test_empty_account_still_renders(self):
         for text in ds.render_all(source([], {})).values():
             ET.fromstring(text)

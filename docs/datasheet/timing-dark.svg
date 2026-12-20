@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="1176" viewBox="0 0 880 1176" role="img" aria-label="SABAS0BA-36 — Timing diagram of monthly commit activity">
+<svg xmlns="http://www.w3.org/2000/svg" class="datasheet-page" width="880" height="1176" viewBox="0 0 880 1176" role="group" aria-label="SABAS0BA-36 — Timing diagram of monthly commit activity">
 <title>SABAS0BA-36 — Timing diagram of monthly commit activity</title>
-<style>text{font-family:'Helvetica Neue', Helvetica, Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif} .m{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace}</style>
+<style>.datasheet-page text{font-family:'Helvetica Neue', Helvetica, Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif} .datasheet-page .m{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace}</style>
 <rect width="880" height="1176" fill="#0d1117"/>
 <text x="36" y="38" font-size="14" fill="#e6edf3" font-weight="700">sabas0ba</text>
 <text x="844" y="38" font-size="14" fill="#e6edf3" class="m" font-weight="700" text-anchor="end">SABAS0BA-36</text>
-<text x="36" y="54" font-size="10" fill="#9ba4ae">github.com/sabas0ba</text>
-<text x="844" y="54" font-size="10" fill="#9ba4ae" class="m" text-anchor="end">SBVR-RSNX-36 – Rev. 2026.12.19</text>
+<a href="https://github.com/sabas0ba"><text x="36" y="54" font-size="10" fill="#9ba4ae">github.com/sabas0ba</text></a>
+<text x="844" y="54" font-size="10" fill="#9ba4ae" class="m" text-anchor="end">SBVR-RSNX-36 – Rev. 2026.12.20</text>
 <line x1="36" y1="63" x2="844" y2="63" stroke="#e6edf3" stroke-width="2"/>
 <text x="36" y="92" font-size="15" fill="#e6edf3" font-weight="700">6  Timing Diagram</text>
 <text x="36" y="114" font-size="11" fill="#9ba4ae">Monthly commit activity. High: at least one commit that month; the figure in a pulse is the commit count.</text>
@@ -18,166 +18,166 @@
 <text x="526" y="149" font-size="11" fill="#e6edf3" class="m" text-anchor="middle">t<tspan baseline-shift="sub" font-size="70%">WIN</tspan> = 6 mo</text>
 <text x="196" y="180" font-size="11" fill="#e6edf3" class="m" font-weight="700" text-anchor="end">CLK (1/month)</text>
 <path d="M 208 182 L 210 170 L 261 170 L 263 182 L 314 182 L 316 170 L 367 170 L 369 182 L 420 182 L 422 170 L 473 170 L 475 182 L 526 182 L 528 170 L 579 170 L 581 182 L 632 182 L 634 170 L 685 170 L 687 182 L 738 182 L 740 170 L 791 170 L 793 182 L 844 182" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linejoin="miter"/>
-<text x="196" y="210" font-size="11" fill="#e6edf3" class="m" text-anchor="end">sabas0ba</text>
+<a href="https://github.com/sabas0ba/sabas0ba"><text x="196" y="210" font-size="11" fill="#e6edf3" class="m" text-anchor="end">sabas0ba</text></a>
 <text x="262" y="211" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">12</text>
 <text x="368" y="211" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">23</text>
 <text x="792" y="211" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">4</text>
 <path d="M 208 200 L 314 200 L 420 200 L 423 212 L 526 212 L 632 212 L 738 212 L 741 200 L 844 200" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linejoin="miter"/>
-<text x="196" y="234" font-size="11" fill="#e6edf3" class="m" text-anchor="end">nixos-config</text>
+<a href="https://github.com/sabas0ba/nixos-config"><text x="196" y="234" font-size="11" fill="#e6edf3" class="m" text-anchor="end">nixos-config</text></a>
 <text x="686" y="235" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">94</text>
 <text x="792" y="235" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">67</text>
 <path d="M 208 236 L 314 236 L 420 236 L 526 236 L 632 236 L 635 224 L 738 224 L 844 224" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linejoin="miter"/>
-<text x="196" y="258" font-size="11" fill="#e6edf3" class="m" text-anchor="end">easyfbt</text>
+<a href="https://github.com/sabas0ba/easyfbt"><text x="196" y="258" font-size="11" fill="#e6edf3" class="m" text-anchor="end">easyfbt</text></a>
 <text x="368" y="259" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">12</text>
 <text x="792" y="259" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">4</text>
 <path d="M 208 260 L 314 260 L 317 248 L 420 248 L 423 260 L 526 260 L 632 260 L 738 260 L 741 248 L 844 248" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linejoin="miter"/>
-<text x="196" y="282" font-size="11" fill="#e6edf3" class="m" text-anchor="end">tang_primer_20k_case</text>
+<a href="https://github.com/sabas0ba/tang_primer_20k_case"><text x="196" y="282" font-size="11" fill="#e6edf3" class="m" text-anchor="end">tang_primer_20k_case</text></a>
 <text x="368" y="283" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">8</text>
 <text x="792" y="283" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">1</text>
 <path d="M 208 284 L 314 284 L 317 272 L 420 272 L 423 284 L 526 284 L 632 284 L 738 284 L 741 272 L 844 272" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linejoin="miter"/>
-<text x="196" y="306" font-size="11" fill="#e6edf3" class="m" text-anchor="end">printables</text>
+<a href="https://github.com/sabas0ba/printables"><text x="196" y="306" font-size="11" fill="#e6edf3" class="m" text-anchor="end">printables</text></a>
 <text x="474" y="307" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">10</text>
 <text x="580" y="307" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">58</text>
 <text x="792" y="307" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">1</text>
 <path d="M 208 308 L 314 308 L 420 308 L 423 296 L 526 296 L 632 296 L 635 308 L 738 308 L 741 296 L 844 296" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linejoin="miter"/>
-<text x="196" y="330" font-size="11" fill="#e6edf3" class="m" text-anchor="end">kicad_skills</text>
+<a href="https://github.com/sabas0ba/kicad_skills"><text x="196" y="330" font-size="11" fill="#e6edf3" class="m" text-anchor="end">kicad_skills</text></a>
 <text x="262" y="331" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">22</text>
 <text x="368" y="331" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">216</text>
 <text x="474" y="331" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">57</text>
 <text x="580" y="331" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">19</text>
 <text x="792" y="331" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">3</text>
 <path d="M 208 320 L 314 320 L 420 320 L 526 320 L 632 320 L 635 332 L 738 332 L 741 320 L 844 320" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linejoin="miter"/>
-<text x="196" y="354" font-size="11" fill="#e6edf3" class="m" text-anchor="end">deco</text>
+<a href="https://github.com/sabas0ba/deco"><text x="196" y="354" font-size="11" fill="#e6edf3" class="m" text-anchor="end">deco</text></a>
 <text x="368" y="355" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">279</text>
 <text x="474" y="355" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">62</text>
 <text x="580" y="355" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">56</text>
 <text x="686" y="355" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">3</text>
 <text x="792" y="355" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">36</text>
 <path d="M 208 356 L 314 356 L 317 344 L 420 344 L 526 344 L 632 344 L 738 344 L 844 344" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linejoin="miter"/>
-<text x="196" y="378" font-size="11" fill="#e6edf3" class="m" text-anchor="end">stone</text>
+<a href="https://github.com/sabas0ba/stone"><text x="196" y="378" font-size="11" fill="#e6edf3" class="m" text-anchor="end">stone</text></a>
 <text x="262" y="379" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">90</text>
 <text x="368" y="379" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">327</text>
 <text x="474" y="379" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">91</text>
 <text x="580" y="379" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">84</text>
 <text x="792" y="379" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">38</text>
 <path d="M 208 368 L 314 368 L 420 368 L 526 368 L 632 368 L 635 380 L 738 380 L 741 368 L 844 368" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linejoin="miter"/>
-<text x="196" y="402" font-size="11" fill="#e6edf3" class="m" text-anchor="end">dev-trend</text>
+<a href="https://github.com/sabas0ba/dev-trend"><text x="196" y="402" font-size="11" fill="#e6edf3" class="m" text-anchor="end">dev-trend</text></a>
 <text x="580" y="403" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">43</text>
 <text x="792" y="403" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">9</text>
 <path d="M 208 404 L 314 404 L 420 404 L 526 404 L 529 392 L 632 392 L 635 404 L 738 404 L 741 392 L 844 392" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linejoin="miter"/>
-<text x="196" y="426" font-size="11" fill="#e6edf3" class="m" text-anchor="end">dev-trend-example</text>
+<a href="https://github.com/sabas0ba/dev-trend-example"><text x="196" y="426" font-size="11" fill="#e6edf3" class="m" text-anchor="end">dev-trend-example</text></a>
 <text x="580" y="427" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">4</text>
 <text x="792" y="427" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">2</text>
 <path d="M 208 428 L 314 428 L 420 428 L 526 428 L 529 416 L 632 416 L 635 428 L 738 428 L 741 416 L 844 416" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linejoin="miter"/>
-<text x="196" y="450" font-size="11" fill="#e6edf3" class="m" text-anchor="end">dowel_examples</text>
+<a href="https://github.com/sabas0ba/dowel_examples"><text x="196" y="450" font-size="11" fill="#e6edf3" class="m" text-anchor="end">dowel_examples</text></a>
 <text x="262" y="451" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">44</text>
 <text x="368" y="451" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">50</text>
 <text x="474" y="451" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">4</text>
 <text x="792" y="451" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">3</text>
 <path d="M 208 440 L 314 440 L 420 440 L 526 440 L 529 452 L 632 452 L 738 452 L 741 440 L 844 440" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linejoin="miter"/>
-<text x="196" y="474" font-size="11" fill="#e6edf3" class="m" text-anchor="end">variscite</text>
+<a href="https://github.com/sabas0ba/variscite"><text x="196" y="474" font-size="11" fill="#e6edf3" class="m" text-anchor="end">variscite</text></a>
 <text x="368" y="475" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">23</text>
 <text x="474" y="475" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">47</text>
 <text x="580" y="475" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">38</text>
 <text x="686" y="475" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">1</text>
 <text x="792" y="475" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">2</text>
 <path d="M 208 476 L 314 476 L 317 464 L 420 464 L 526 464 L 632 464 L 738 464 L 844 464" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linejoin="miter"/>
-<text x="196" y="498" font-size="11" fill="#e6edf3" class="m" text-anchor="end">typedsolid</text>
+<a href="https://github.com/sabas0ba/typedsolid"><text x="196" y="498" font-size="11" fill="#e6edf3" class="m" text-anchor="end">typedsolid</text></a>
 <text x="474" y="499" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">23</text>
 <text x="580" y="499" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">14</text>
 <text x="792" y="499" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">1</text>
 <path d="M 208 500 L 314 500 L 420 500 L 423 488 L 526 488 L 632 488 L 635 500 L 738 500 L 741 488 L 844 488" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linejoin="miter"/>
-<text x="196" y="522" font-size="11" fill="#e6edf3" class="m" text-anchor="end">vrc_sabaprops</text>
+<a href="https://github.com/sabas0ba/vrc_sabaprops"><text x="196" y="522" font-size="11" fill="#e6edf3" class="m" text-anchor="end">vrc_sabaprops</text></a>
 <text x="262" y="523" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">5</text>
 <text x="368" y="523" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">94</text>
 <text x="474" y="523" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">102</text>
 <text x="580" y="523" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">86</text>
 <text x="686" y="523" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">1</text>
 <path d="M 208 512 L 314 512 L 420 512 L 526 512 L 632 512 L 738 512 L 741 524 L 844 524" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linejoin="miter"/>
-<text x="196" y="546" font-size="11" fill="#e6edf3" class="m" text-anchor="end">dotfiles</text>
+<a href="https://github.com/sabas0ba/dotfiles"><text x="196" y="546" font-size="11" fill="#e6edf3" class="m" text-anchor="end">dotfiles</text></a>
 <text x="262" y="547" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">16</text>
 <text x="368" y="547" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">102</text>
 <text x="474" y="547" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">41</text>
 <text x="580" y="547" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">15</text>
 <text x="686" y="547" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">2</text>
 <path d="M 208 536 L 314 536 L 420 536 L 526 536 L 632 536 L 738 536 L 741 548 L 844 548" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linejoin="miter"/>
-<text x="196" y="570" font-size="11" fill="#e6edf3" class="m" text-anchor="end">my-stackchan</text>
+<a href="https://github.com/sabas0ba/my-stackchan"><text x="196" y="570" font-size="11" fill="#e6edf3" class="m" text-anchor="end">my-stackchan</text></a>
 <text x="474" y="571" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">66</text>
 <text x="580" y="571" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">23</text>
 <path d="M 208 572 L 314 572 L 420 572 L 423 560 L 526 560 L 632 560 L 635 572 L 738 572 L 844 572" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linejoin="miter"/>
-<text x="196" y="594" font-size="11" fill="#e6edf3" class="m" text-anchor="end">vr-dummy-headset</text>
+<a href="https://github.com/sabas0ba/vr-dummy-headset"><text x="196" y="594" font-size="11" fill="#e6edf3" class="m" text-anchor="end">vr-dummy-headset</text></a>
 <text x="580" y="595" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">37</text>
 <path d="M 208 596 L 314 596 L 420 596 L 526 596 L 529 584 L 632 584 L 635 596 L 738 596 L 844 596" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linejoin="miter"/>
-<text x="196" y="618" font-size="11" fill="#e6edf3" class="m" text-anchor="end">tang_nano_9k_case</text>
+<a href="https://github.com/sabas0ba/tang_nano_9k_case"><text x="196" y="618" font-size="11" fill="#e6edf3" class="m" text-anchor="end">tang_nano_9k_case</text></a>
 <text x="368" y="619" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">8</text>
 <text x="580" y="619" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">4</text>
 <path d="M 208 620 L 314 620 L 317 608 L 420 608 L 423 620 L 526 620 L 529 608 L 632 608 L 635 620 L 738 620 L 844 620" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linejoin="miter"/>
-<text x="196" y="642" font-size="11" fill="#e6edf3" class="m" text-anchor="end">vrc_sabatools</text>
+<a href="https://github.com/sabas0ba/vrc_sabatools"><text x="196" y="642" font-size="11" fill="#e6edf3" class="m" text-anchor="end">vrc_sabatools</text></a>
 <text x="368" y="643" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">20</text>
 <text x="474" y="643" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">9</text>
 <path d="M 208 644 L 314 644 L 317 632 L 420 632 L 526 632 L 529 644 L 632 644 L 738 644 L 844 644" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linejoin="miter"/>
-<text x="196" y="666" font-size="11" fill="#e6edf3" class="m" text-anchor="end">stl-viewer</text>
+<a href="https://github.com/sabas0ba/stl-viewer"><text x="196" y="666" font-size="11" fill="#e6edf3" class="m" text-anchor="end">stl-viewer</text></a>
 <text x="368" y="667" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">26</text>
 <text x="474" y="667" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">3</text>
 <path d="M 208 668 L 314 668 L 317 656 L 420 656 L 526 656 L 529 668 L 632 668 L 738 668 L 844 668" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linejoin="miter"/>
-<text x="196" y="690" font-size="11" fill="#e6edf3" class="m" text-anchor="end">vrc_sabaaccessory</text>
+<a href="https://github.com/sabas0ba/vrc_sabaaccessory"><text x="196" y="690" font-size="11" fill="#e6edf3" class="m" text-anchor="end">vrc_sabaaccessory</text></a>
 <text x="368" y="691" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">18</text>
 <text x="474" y="691" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">5</text>
 <path d="M 208 692 L 314 692 L 317 680 L 420 680 L 526 680 L 529 692 L 632 692 L 738 692 L 844 692" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linejoin="miter"/>
-<text x="196" y="714" font-size="11" fill="#e6edf3" class="m" text-anchor="end">vrc_sabashader</text>
+<a href="https://github.com/sabas0ba/vrc_sabashader"><text x="196" y="714" font-size="11" fill="#e6edf3" class="m" text-anchor="end">vrc_sabashader</text></a>
 <text x="262" y="715" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">3</text>
 <text x="368" y="715" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">82</text>
 <text x="474" y="715" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">28</text>
 <path d="M 208 704 L 314 704 L 420 704 L 526 704 L 529 716 L 632 716 L 738 716 L 844 716" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linejoin="miter"/>
-<text x="196" y="738" font-size="11" fill="#e6edf3" class="m" text-anchor="end">test_vrc_sabax</text>
+<a href="https://github.com/sabas0ba/test_vrc_sabax"><text x="196" y="738" font-size="11" fill="#e6edf3" class="m" text-anchor="end">test_vrc_sabax</text></a>
 <text x="474" y="739" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">14</text>
 <path d="M 208 740 L 314 740 L 420 740 L 423 728 L 526 728 L 529 740 L 632 740 L 738 740 L 844 740" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linejoin="miter"/>
-<text x="196" y="762" font-size="11" fill="#e6edf3" class="m" text-anchor="end">dowel</text>
+<a href="https://github.com/sabas0ba/dowel"><text x="196" y="762" font-size="11" fill="#e6edf3" class="m" text-anchor="end">dowel</text></a>
 <text x="262" y="763" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">135</text>
 <text x="368" y="763" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">164</text>
 <text x="474" y="763" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">3</text>
 <path d="M 208 752 L 314 752 L 420 752 L 526 752 L 529 764 L 632 764 L 738 764 L 844 764" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linejoin="miter"/>
-<text x="196" y="786" font-size="11" fill="#e6edf3" class="m" text-anchor="end">vivado-container-suite</text>
+<a href="https://github.com/sabas0ba/vivado-container-suite"><text x="196" y="786" font-size="11" fill="#e6edf3" class="m" text-anchor="end">vivado-container-suite</text></a>
 <text x="368" y="787" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">10</text>
 <text x="474" y="787" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">6</text>
 <path d="M 208 788 L 314 788 L 317 776 L 420 776 L 526 776 L 529 788 L 632 788 L 738 788 L 844 788" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linejoin="miter"/>
-<text x="196" y="810" font-size="11" fill="#e6edf3" class="m" text-anchor="end">pages-style</text>
+<a href="https://github.com/sabas0ba/pages-style"><text x="196" y="810" font-size="11" fill="#e6edf3" class="m" text-anchor="end">pages-style</text></a>
 <text x="368" y="811" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">13</text>
 <text x="474" y="811" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">5</text>
 <path d="M 208 812 L 314 812 L 317 800 L 420 800 L 526 800 L 529 812 L 632 812 L 738 812 L 844 812" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linejoin="miter"/>
-<text x="196" y="834" font-size="11" fill="#e6edf3" class="m" text-anchor="end">tig</text>
+<a href="https://github.com/sabas0ba/tig"><text x="196" y="834" font-size="11" fill="#e6edf3" class="m" text-anchor="end">tig</text></a>
 <text x="368" y="835" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">32</text>
 <text x="474" y="835" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">4</text>
 <path d="M 208 836 L 314 836 L 317 824 L 420 824 L 526 824 L 529 836 L 632 836 L 738 836 L 844 836" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linejoin="miter"/>
-<text x="196" y="858" font-size="11" fill="#e6edf3" class="m" text-anchor="end">text-watermark-sample</text>
+<a href="https://github.com/sabas0ba/text-watermark-sample"><text x="196" y="858" font-size="11" fill="#e6edf3" class="m" text-anchor="end">text-watermark-sample</text></a>
 <text x="368" y="859" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">4</text>
 <text x="474" y="859" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">2</text>
 <path d="M 208 860 L 314 860 L 317 848 L 420 848 L 526 848 L 529 860 L 632 860 L 738 860 L 844 860" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linejoin="miter"/>
-<text x="196" y="882" font-size="11" fill="#e6edf3" class="m" text-anchor="end">qemu_custom_dev</text>
+<a href="https://github.com/sabas0ba/qemu_custom_dev"><text x="196" y="882" font-size="11" fill="#e6edf3" class="m" text-anchor="end">qemu_custom_dev</text></a>
 <text x="262" y="883" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">22</text>
 <text x="474" y="883" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">2</text>
 <path d="M 208 872 L 314 872 L 317 884 L 420 884 L 423 872 L 526 872 L 529 884 L 632 884 L 738 884 L 844 884" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linejoin="miter"/>
-<text x="196" y="906" font-size="11" fill="#e6edf3" class="m" text-anchor="end">hello_veryl</text>
+<a href="https://github.com/sabas0ba/hello_veryl"><text x="196" y="906" font-size="11" fill="#e6edf3" class="m" text-anchor="end">hello_veryl</text></a>
 <text x="262" y="907" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">81</text>
 <text x="368" y="907" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">53</text>
 <path d="M 208 896 L 314 896 L 420 896 L 423 908 L 526 908 L 632 908 L 738 908 L 844 908" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linejoin="miter"/>
-<text x="196" y="930" font-size="11" fill="#e6edf3" class="m" text-anchor="end">rpi-provision</text>
+<a href="https://github.com/sabas0ba/rpi-provision"><text x="196" y="930" font-size="11" fill="#e6edf3" class="m" text-anchor="end">rpi-provision</text></a>
 <text x="368" y="931" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">25</text>
 <path d="M 208 932 L 314 932 L 317 920 L 420 920 L 423 932 L 526 932 L 632 932 L 738 932 L 844 932" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linejoin="miter"/>
-<text x="196" y="954" font-size="11" fill="#e6edf3" class="m" text-anchor="end">hoshizora</text>
+<a href="https://github.com/sabas0ba/hoshizora"><text x="196" y="954" font-size="11" fill="#e6edf3" class="m" text-anchor="end">hoshizora</text></a>
 <text x="368" y="955" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">17</text>
 <path d="M 208 956 L 314 956 L 317 944 L 420 944 L 423 956 L 526 956 L 632 956 L 738 956 L 844 956" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linejoin="miter"/>
-<text x="196" y="978" font-size="11" fill="#e6edf3" class="m" text-anchor="end">font8x16-workbench</text>
+<a href="https://github.com/sabas0ba/font8x16-workbench"><text x="196" y="978" font-size="11" fill="#e6edf3" class="m" text-anchor="end">font8x16-workbench</text></a>
 <text x="262" y="979" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">3</text>
 <text x="368" y="979" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">2</text>
 <path d="M 208 968 L 314 968 L 420 968 L 423 980 L 526 980 L 632 980 L 738 980 L 844 980" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linejoin="miter"/>
-<text x="196" y="1002" font-size="11" fill="#e6edf3" class="m" text-anchor="end">rv32mbt</text>
+<a href="https://github.com/sabas0ba/rv32mbt"><text x="196" y="1002" font-size="11" fill="#e6edf3" class="m" text-anchor="end">rv32mbt</text></a>
 <text x="262" y="1003" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">89</text>
 <path d="M 208 992 L 314 992 L 317 1004 L 420 1004 L 526 1004 L 632 1004 L 738 1004 L 844 1004" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linejoin="miter"/>
-<text x="196" y="1026" font-size="11" fill="#e6edf3" class="m" text-anchor="end">claude-usage-tray</text>
+<a href="https://github.com/sabas0ba/claude-usage-tray"><text x="196" y="1026" font-size="11" fill="#e6edf3" class="m" text-anchor="end">claude-usage-tray</text></a>
 <text x="262" y="1027" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">10</text>
 <path d="M 208 1016 L 314 1016 L 317 1028 L 420 1028 L 526 1028 L 632 1028 L 738 1028 L 844 1028" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linejoin="miter"/>
-<text x="196" y="1050" font-size="11" fill="#e6edf3" class="m" text-anchor="end">retrix</text>
+<a href="https://github.com/sabas0ba/retrix"><text x="196" y="1050" font-size="11" fill="#e6edf3" class="m" text-anchor="end">retrix</text></a>
 <text x="262" y="1051" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">9</text>
 <path d="M 208 1040 L 314 1040 L 317 1052 L 420 1052 L 526 1052 L 632 1052 L 738 1052 L 844 1052" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linejoin="miter"/>
 <line x1="208" y1="162" x2="208" y2="1064" stroke="#3a414a" stroke-width="0.5" stroke-dasharray="2 3"/>
@@ -196,6 +196,6 @@
 <text x="791" y="1078" font-size="10" fill="#e6edf3" text-anchor="middle">Dec</text>
 <text x="440" y="1114" font-size="11" fill="#9ba4ae" text-anchor="middle">Figure 6-1. Default branches, bot commits excluded, most recently active first.</text>
 <line x1="36" y1="1146" x2="844" y2="1146" stroke="#e6edf3" stroke-width="1"/>
-<text x="36" y="1162" font-size="10" fill="#9ba4ae">Drawn from public GitHub data as of 2026-12-19.</text>
+<text x="36" y="1162" font-size="10" fill="#9ba4ae">Drawn from public GitHub data as of 2026-12-20.</text>
 <text x="844" y="1162" font-size="10" fill="#9ba4ae" text-anchor="end">Page 3 of 5</text>
 </svg>

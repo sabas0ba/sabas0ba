@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="790" viewBox="0 0 880 790" role="img" aria-label="SABAS0BA-36 — Datasheet cover: pin configuration and electrical characteristics">
+<svg xmlns="http://www.w3.org/2000/svg" class="datasheet-page" width="880" height="790" viewBox="0 0 880 790" role="group" aria-label="SABAS0BA-36 — Datasheet cover: pin configuration and electrical characteristics">
 <title>SABAS0BA-36 — Datasheet cover: pin configuration and electrical characteristics</title>
-<style>text{font-family:'Helvetica Neue', Helvetica, Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif} .m{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace}</style>
+<style>.datasheet-page text{font-family:'Helvetica Neue', Helvetica, Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif} .datasheet-page .m{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace}</style>
 <rect width="880" height="790" fill="#0d1117"/>
 <text x="36" y="38" font-size="14" fill="#e6edf3" font-weight="700">sabas0ba</text>
 <text x="844" y="38" font-size="14" fill="#e6edf3" class="m" font-weight="700" text-anchor="end">SABAS0BA-36</text>
-<text x="36" y="54" font-size="10" fill="#9ba4ae">github.com/sabas0ba</text>
-<text x="844" y="54" font-size="10" fill="#9ba4ae" class="m" text-anchor="end">SBVR-RSNX-36 – Rev. 2026.12.19</text>
+<a href="https://github.com/sabas0ba"><text x="36" y="54" font-size="10" fill="#9ba4ae">github.com/sabas0ba</text></a>
+<text x="844" y="54" font-size="10" fill="#9ba4ae" class="m" text-anchor="end">SBVR-RSNX-36 – Rev. 2026.12.20</text>
 <line x1="36" y1="63" x2="844" y2="63" stroke="#e6edf3" stroke-width="2"/>
 <text x="36" y="112" font-size="34" fill="#e6edf3" class="m" font-weight="700">SABAS0BA-36</text>
 <text x="36" y="138" font-size="16" fill="#e6edf3">mochimochi engineer</text>
@@ -43,52 +43,52 @@
 <circle cx="602" cy="240" r="3" fill="#e6edf3" stroke="#e6edf3" stroke-width="1"/>
 <text x="638" y="324" font-size="12" class="m" font-weight="700" fill="#e6edf3" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 638 324)">SABAS0BA-36</text>
 <rect x="574" y="244" width="16" height="6" fill="none" stroke="#e6edf3" stroke-width="1"/>
-<text x="568" y="251" font-size="10.5" fill="#e6edf3" class="m" text-anchor="end">stone</text>
+<a href="https://github.com/sabas0ba/stone"><text x="568" y="251" font-size="10.5" fill="#e6edf3" class="m" text-anchor="end">stone</text></a>
 <text x="598" y="251" font-size="9" fill="#9ba4ae">1</text>
 <rect x="574" y="266" width="16" height="6" fill="none" stroke="#e6edf3" stroke-width="1"/>
-<text x="568" y="273" font-size="10.5" fill="#e6edf3" class="m" text-anchor="end">deco</text>
+<a href="https://github.com/sabas0ba/deco"><text x="568" y="273" font-size="10.5" fill="#e6edf3" class="m" text-anchor="end">deco</text></a>
 <text x="598" y="273" font-size="9" fill="#9ba4ae">2</text>
 <rect x="574" y="288" width="16" height="6" fill="none" stroke="#e6edf3" stroke-width="1"/>
-<text x="568" y="295" font-size="10.5" fill="#e6edf3" class="m" text-anchor="end">kicad_skills</text>
+<a href="https://github.com/sabas0ba/kicad_skills"><text x="568" y="295" font-size="10.5" fill="#e6edf3" class="m" text-anchor="end">kicad_skills</text></a>
 <text x="598" y="295" font-size="9" fill="#9ba4ae">3</text>
 <rect x="574" y="310" width="16" height="6" fill="none" stroke="#e6edf3" stroke-width="1"/>
-<text x="568" y="317" font-size="10.5" fill="#e6edf3" class="m" text-anchor="end">dowel</text>
+<a href="https://github.com/sabas0ba/dowel"><text x="568" y="317" font-size="10.5" fill="#e6edf3" class="m" text-anchor="end">dowel</text></a>
 <text x="598" y="317" font-size="9" fill="#9ba4ae">4</text>
 <rect x="574" y="332" width="16" height="6" fill="none" stroke="#e6edf3" stroke-width="1"/>
-<text x="568" y="339" font-size="10.5" fill="#e6edf3" class="m" text-anchor="end">vrc_sabaprops</text>
+<a href="https://github.com/sabas0ba/vrc_sabaprops"><text x="568" y="339" font-size="10.5" fill="#e6edf3" class="m" text-anchor="end">vrc_sabaprops</text></a>
 <text x="598" y="339" font-size="9" fill="#9ba4ae">5</text>
 <rect x="574" y="354" width="16" height="6" fill="none" stroke="#e6edf3" stroke-width="1"/>
-<text x="568" y="361" font-size="10.5" fill="#e6edf3" class="m" text-anchor="end">dotfiles</text>
+<a href="https://github.com/sabas0ba/dotfiles"><text x="568" y="361" font-size="10.5" fill="#e6edf3" class="m" text-anchor="end">dotfiles</text></a>
 <text x="598" y="361" font-size="9" fill="#9ba4ae">6</text>
 <rect x="574" y="376" width="16" height="6" fill="none" stroke="#e6edf3" stroke-width="1"/>
-<text x="568" y="383" font-size="10.5" fill="#e6edf3" class="m" text-anchor="end">nixos-config</text>
+<a href="https://github.com/sabas0ba/nixos-config"><text x="568" y="383" font-size="10.5" fill="#e6edf3" class="m" text-anchor="end">nixos-config</text></a>
 <text x="598" y="383" font-size="9" fill="#9ba4ae">7</text>
 <rect x="574" y="398" width="16" height="6" fill="none" stroke="#e6edf3" stroke-width="1"/>
-<text x="568" y="405" font-size="10.5" fill="#e6edf3" class="m" text-anchor="end">hello_veryl</text>
+<a href="https://github.com/sabas0ba/hello_veryl"><text x="568" y="405" font-size="10.5" fill="#e6edf3" class="m" text-anchor="end">hello_veryl</text></a>
 <text x="598" y="405" font-size="9" fill="#9ba4ae">8</text>
 <rect x="686" y="398" width="16" height="6" fill="none" stroke="#e6edf3" stroke-width="1"/>
-<text x="708" y="405" font-size="10.5" fill="#e6edf3" class="m">vrc_sabashader</text>
+<a href="https://github.com/sabas0ba/vrc_sabashader"><text x="708" y="405" font-size="10.5" fill="#e6edf3" class="m">vrc_sabashader</text></a>
 <text x="678" y="405" font-size="9" fill="#9ba4ae" text-anchor="end">9</text>
 <rect x="686" y="376" width="16" height="6" fill="none" stroke="#e6edf3" stroke-width="1"/>
-<text x="708" y="383" font-size="10.5" fill="#e6edf3" class="m">variscite</text>
+<a href="https://github.com/sabas0ba/variscite"><text x="708" y="383" font-size="10.5" fill="#e6edf3" class="m">variscite</text></a>
 <text x="678" y="383" font-size="9" fill="#9ba4ae" text-anchor="end">10</text>
 <rect x="686" y="354" width="16" height="6" fill="none" stroke="#e6edf3" stroke-width="1"/>
-<text x="708" y="361" font-size="10.5" fill="#e6edf3" class="m">dowel_examples</text>
+<a href="https://github.com/sabas0ba/dowel_examples"><text x="708" y="361" font-size="10.5" fill="#e6edf3" class="m">dowel_examples</text></a>
 <text x="678" y="361" font-size="9" fill="#9ba4ae" text-anchor="end">11</text>
 <rect x="686" y="332" width="16" height="6" fill="none" stroke="#e6edf3" stroke-width="1"/>
-<text x="708" y="339" font-size="10.5" fill="#e6edf3" class="m">my-stackchan</text>
+<a href="https://github.com/sabas0ba/my-stackchan"><text x="708" y="339" font-size="10.5" fill="#e6edf3" class="m">my-stackchan</text></a>
 <text x="678" y="339" font-size="9" fill="#9ba4ae" text-anchor="end">12</text>
 <rect x="686" y="310" width="16" height="6" fill="none" stroke="#e6edf3" stroke-width="1"/>
-<text x="708" y="317" font-size="10.5" fill="#e6edf3" class="m">rv32mbt</text>
+<a href="https://github.com/sabas0ba/rv32mbt"><text x="708" y="317" font-size="10.5" fill="#e6edf3" class="m">rv32mbt</text></a>
 <text x="678" y="317" font-size="9" fill="#9ba4ae" text-anchor="end">13</text>
 <rect x="686" y="288" width="16" height="6" fill="none" stroke="#e6edf3" stroke-width="1"/>
-<text x="708" y="295" font-size="10.5" fill="#e6edf3" class="m">printables</text>
+<a href="https://github.com/sabas0ba/printables"><text x="708" y="295" font-size="10.5" fill="#e6edf3" class="m">printables</text></a>
 <text x="678" y="295" font-size="9" fill="#9ba4ae" text-anchor="end">14</text>
 <rect x="686" y="266" width="16" height="6" fill="none" stroke="#e6edf3" stroke-width="1"/>
-<text x="708" y="273" font-size="10.5" fill="#e6edf3" class="m">dev-trend</text>
+<a href="https://github.com/sabas0ba/dev-trend"><text x="708" y="273" font-size="10.5" fill="#e6edf3" class="m">dev-trend</text></a>
 <text x="678" y="273" font-size="9" fill="#9ba4ae" text-anchor="end">15</text>
 <rect x="686" y="244" width="16" height="6" fill="none" stroke="#e6edf3" stroke-width="1"/>
-<text x="708" y="251" font-size="10.5" fill="#e6edf3" class="m">sabas0ba</text>
+<a href="https://github.com/sabas0ba/sabas0ba"><text x="708" y="251" font-size="10.5" fill="#e6edf3" class="m">sabas0ba</text></a>
 <text x="678" y="251" font-size="9" fill="#9ba4ae" text-anchor="end">16</text>
 <text x="638" y="438" font-size="11" fill="#9ba4ae" text-anchor="middle">Top view. One pin per repository, busiest first.</text>
 <text x="36" y="522" font-size="15" fill="#e6edf3" font-weight="700">4  Electrical Characteristics</text>
@@ -143,7 +143,7 @@
 <line x1="36" y1="676" x2="844" y2="676" stroke="#3a414a" stroke-width="0.8"/>
 <text x="42" y="691" font-size="11" fill="#e6edf3">Repository age</text>
 <text x="238" y="691" font-size="11" fill="#e6edf3">t<tspan baseline-shift="sub" font-size="70%">AGE</tspan></text>
-<text x="312" y="691" font-size="11" fill="#e6edf3">at 2026-12-19</text>
+<text x="312" y="691" font-size="11" fill="#e6edf3">at 2026-12-20</text>
 <text x="578" y="691" font-size="11" fill="#e6edf3" text-anchor="end">21</text>
 <text x="636" y="691" font-size="11" fill="#e6edf3" text-anchor="end">130.5</text>
 <text x="694" y="691" font-size="11" fill="#e6edf3" text-anchor="end">153</text>
@@ -159,6 +159,6 @@
 <line x1="36" y1="720" x2="844" y2="720" stroke="#e6edf3" stroke-width="1.5"/>
 <text x="36" y="738" font-size="10" fill="#9ba4ae">Commits are counted on each default branch; commits by bots are excluded. TYP is the median.</text>
 <line x1="36" y1="760" x2="844" y2="760" stroke="#e6edf3" stroke-width="1"/>
-<text x="36" y="776" font-size="10" fill="#9ba4ae">Drawn from public GitHub data as of 2026-12-19.</text>
+<text x="36" y="776" font-size="10" fill="#9ba4ae">Drawn from public GitHub data as of 2026-12-20.</text>
 <text x="844" y="776" font-size="10" fill="#9ba4ae" text-anchor="end">Page 1 of 5</text>
 </svg>

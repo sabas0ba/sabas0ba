@@ -479,6 +479,12 @@ SANS = ("'Helvetica Neue', Helvetica, Arial, 'Liberation Sans', "
 MONO = ("ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', "
         "'DejaVu Sans Mono', monospace")
 MONO_ADVANCE = 0.6  # character width of the monospace face, in em
+ROOT_CLASS = "datasheet-page"  # scopes the embedded style rules
+QUOTE = {'"': "&quot;"}  # extra entities for attribute values
+
+
+def repo_url(owner: str, name: str) -> str:
+    return f"{GIT_ROOT}/{owner}/{name}"
 
 
 def _num(value: float) -> str:
@@ -524,7 +530,13 @@ class Canvas:
         )
 
     def text(self, x, y, value: str, size=12.0, mono=False, bold=False,
-             anchor="start", role="ink", italic=False, symbol=False) -> None:
+             anchor="start", role="ink", italic=False, symbol=False,
+             href: str = "") -> None:
+        """Draw ``value``; with ``href``, the text is also a link to it.
+
+        A link only works where the SVG is part of the page (inline); loaded
+        through ``<img>``, as the README does, it is drawn the same and inert.
+        """
         attrs = [f'x="{_num(x)}"', f'y="{_num(y)}"', f'font-size="{_num(size)}"',
                  f'fill="{self.color(role)}"']
         if mono:
@@ -536,7 +548,10 @@ class Canvas:
         if anchor != "start":
             attrs.append(f'text-anchor="{anchor}"')
         body = _symbol(value) if symbol else escape(value)
-        self.parts.append(f'<text {" ".join(attrs)}>{body}</text>')
+        element = f'<text {" ".join(attrs)}>{body}</text>'
+        if href:
+            element = f'<a href="{escape(href, QUOTE)}">{element}</a>'
+        self.parts.append(element)
 
 
 def _symbol(value: str) -> str:
@@ -568,11 +583,16 @@ def fit(value: str, chars: int) -> str:
 
 
 def document(theme: Theme, height: float, title: str, body: Sequence[str]) -> str:
+    # The style rules are scoped to the root's class, so a page that inlines
+    # the SVG keeps its own text styling. role="group" rather than "img", so
+    # the links stay reachable once inlined.
     return (
-        f'<svg xmlns="http://www.w3.org/2000/svg" width="{WIDTH}" height="{_num(height)}" '
-        f'viewBox="0 0 {WIDTH} {_num(height)}" role="img" aria-label="{escape(title)}">\n'
+        f'<svg xmlns="http://www.w3.org/2000/svg" class="{ROOT_CLASS}" width="{WIDTH}" '
+        f'height="{_num(height)}" viewBox="0 0 {WIDTH} {_num(height)}" role="group" '
+        f'aria-label="{escape(title, QUOTE)}">\n'
         f"<title>{escape(title)}</title>\n"
-        f"<style>text{{font-family:{SANS}}} .m{{font-family:{MONO}}}</style>\n"
+        f"<style>.{ROOT_CLASS} text{{font-family:{SANS}}} "
+        f".{ROOT_CLASS} .m{{font-family:{MONO}}}</style>\n"
         f'<rect width="{WIDTH}" height="{_num(height)}" fill="{theme.paper}"/>\n'
         + "\n".join(body)
         + "\n</svg>\n"
@@ -596,7 +616,8 @@ class Page:
         rev = self.source.as_of.strftime("%Y.%m.%d")
         c.text(MARGIN, 38, self.owner, size=14, bold=True)
         c.text(WIDTH - MARGIN, 38, self.part, size=14, mono=True, bold=True, anchor="end")
-        c.text(MARGIN, 54, f"github.com/{self.owner}", size=10, role="muted")
+        c.text(MARGIN, 54, f"github.com/{self.owner}", size=10, role="muted",
+               href=f"{GIT_ROOT}/{self.owner}")
         c.text(WIDTH - MARGIN, 54,
                f"{ordering_code(self.owner, self.figures)} – Rev. {rev}",
                size=10, mono=True, role="muted", anchor="end")
@@ -710,7 +731,7 @@ def render_cover(page: Page) -> float:
     # Right column: pin configuration.
     rx = 432
     ry = page.section(top, "3", "Pin Configuration", x=rx)
-    ry = _draw_package(c, rx, ry + 6, pin_repos(f, src.repos), page.part)
+    ry = _draw_package(c, rx, ry + 6, pin_repos(f, src.repos), page.part, page.owner)
     c.text(rx + (WIDTH - MARGIN - rx) / 2, ry + 18,
            "Top view. One pin per repository, busiest first.",
            size=11, role="muted", anchor="middle")
@@ -746,8 +767,12 @@ def render_cover(page: Page) -> float:
     return page.footer(y + 40)
 
 
-def _draw_package(c: Canvas, x: float, y: float, names: Sequence[str], part: str) -> float:
-    """SOIC drawing: pins 1..n/2 down the left, the rest up the right."""
+def _draw_package(c: Canvas, x: float, y: float, names: Sequence[str], part: str,
+                  owner: str) -> float:
+    """SOIC drawing: pins 1..n/2 down the left, the rest up the right.
+
+    Each pin label links to its repository on GitHub.
+    """
     per_side = max(1, len(names) // 2)
     pitch, lead, body_w = 22, 16, 96
     label_size, label_chars = 10.5, 22
@@ -774,12 +799,12 @@ def _draw_package(c: Canvas, x: float, y: float, names: Sequence[str], part: str
         if left:
             c.rect(body_x - lead, py - 3, lead, 6, width=1)
             c.text(body_x - lead - 6, py + 4, fit(name, label_chars), size=label_size,
-                   mono=True, anchor="end")
+                   mono=True, anchor="end", href=repo_url(owner, name))
             c.text(body_x + 8, py + 4, str(index + 1), size=9, role="muted")
         else:
             c.rect(body_x + body_w, py - 3, lead, 6, width=1)
             c.text(body_x + body_w + lead + 6, py + 4, fit(name, label_chars),
-                   size=label_size, mono=True)
+                   size=label_size, mono=True, href=repo_url(owner, name))
             c.text(body_x + body_w - 8, py + 4, str(index + 1), size=9, role="muted",
                    anchor="end")
     assert label_w > 0
@@ -816,7 +841,8 @@ def render_blocks(page: Page) -> float:
             c.line(bx, top + 28, bx + block_w, top + 28, width=0.75, role="rule")
             ny = top + 44
             for name in names[:MAX_BLOCK_NAMES]:
-                c.text(bx + 10, ny, fit(name, 30), size=11, mono=True)
+                c.text(bx + 10, ny, fit(name, 30), size=11, mono=True,
+                       href=repo_url(page.owner, name))
                 ny += 16
             if len(names) > MAX_BLOCK_NAMES:
                 c.text(bx + 10, ny, f"+{len(names) - MAX_BLOCK_NAMES} more", size=11,
@@ -899,9 +925,9 @@ def render_timing(page: Page) -> float:
     grid_top = y
     # Clock: one period per month.
     def wave_row(label: str, levels: Sequence[bool], counts: Sequence[int], base: float,
-                 bold: bool = False) -> None:
+                 bold: bool = False, href: str = "") -> None:
         c.text(x0 - 12, base - swing / 2 + 4, fit(label, 24), size=11, mono=True,
-               bold=bold, anchor="end")
+               bold=bold, anchor="end", href=href)
         hi, lo = base - swing, base
         points: list[str] = []
         level = levels[0] if levels else False
@@ -932,7 +958,8 @@ def render_timing(page: Page) -> float:
     for name in shown:
         monthly = src.activity.get(name, Activity()).monthly
         counts = [monthly.get(m, 0) for m in f.months]
-        wave_row(name, [v > 0 for v in counts], counts, y + swing)
+        wave_row(name, [v > 0 for v in counts], counts, y + swing,
+                 href=repo_url(page.owner, name))
         y += pitch
     grid_bottom = y
 
