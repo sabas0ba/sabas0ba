@@ -21,7 +21,7 @@
 <a href="https://github.com/sabas0ba/sabas0ba"><text x="196" y="210" font-size="11" fill="#111111" class="m" text-anchor="end">sabas0ba</text></a>
 <text x="262" y="211" font-size="9" fill="#5f6368" class="m" text-anchor="middle">12</text>
 <text x="368" y="211" font-size="9" fill="#5f6368" class="m" text-anchor="middle">23</text>
-<text x="792" y="211" font-size="9" fill="#5f6368" class="m" text-anchor="middle">4</text>
+<text x="792" y="211" font-size="9" fill="#5f6368" class="m" text-anchor="middle">6</text>
 <path d="M 208 200 L 314 200 L 420 200 L 423 212 L 526 212 L 632 212 L 738 212 L 741 200 L 844 200" fill="none" stroke="#111111" stroke-width="1.2" stroke-linejoin="miter"/>
 <a href="https://github.com/sabas0ba/nixos-config"><text x="196" y="234" font-size="11" fill="#111111" class="m" text-anchor="end">nixos-config</text></a>
 <text x="686" y="235" font-size="9" fill="#5f6368" class="m" text-anchor="middle">94</text>
