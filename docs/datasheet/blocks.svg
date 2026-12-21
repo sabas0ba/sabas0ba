@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" class="datasheet-page" width="880" height="650" viewBox="0 0 880 650" role="group" aria-label="SABAS0BA-36 — Functional block diagram">
-<title>SABAS0BA-36 — Functional block diagram</title>
+<svg xmlns="http://www.w3.org/2000/svg" class="datasheet-page" width="880" height="650" viewBox="0 0 880 650" role="group" aria-label="SABAS0BA-35 — Functional block diagram">
+<title>SABAS0BA-35 — Functional block diagram</title>
 <style>.datasheet-page text{font-family:'Helvetica Neue', Helvetica, Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif} .datasheet-page .m{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace}</style>
 <rect width="880" height="650" fill="#ffffff"/>
 <text x="36" y="38" font-size="14" fill="#111111" font-weight="700">sabas0ba</text>
-<text x="844" y="38" font-size="14" fill="#111111" class="m" font-weight="700" text-anchor="end">SABAS0BA-36</text>
+<text x="844" y="38" font-size="14" fill="#111111" class="m" font-weight="700" text-anchor="end">SABAS0BA-35</text>
 <a href="https://github.com/sabas0ba"><text x="36" y="54" font-size="10" fill="#5f6368">github.com/sabas0ba</text></a>
-<text x="844" y="54" font-size="10" fill="#5f6368" class="m" text-anchor="end">SBVR-RSNX-36 – Rev. 2026.12.20</text>
+<text x="844" y="54" font-size="10" fill="#5f6368" class="m" text-anchor="end">SBVR-PYNX-35 – Rev. 2026.12.21</text>
 <line x1="36" y1="63" x2="844" y2="63" stroke="#111111" stroke-width="2"/>
 <text x="36" y="92" font-size="15" fill="#111111" font-weight="700">5  Functional Block Diagram</text>
 <rect x="36" y="124" width="240" height="150" fill="none" stroke="#111111" stroke-width="1.2"/>
@@ -27,13 +27,12 @@
 <line x1="320" y1="152" x2="560" y2="152" stroke="#c8c8c8" stroke-width="0.8"/>
 <a href="https://github.com/sabas0ba/kicad_skills"><text x="330" y="168" font-size="11" fill="#111111" class="m">kicad_skills</text></a>
 <a href="https://github.com/sabas0ba/printables"><text x="330" y="184" font-size="11" fill="#111111" class="m">printables</text></a>
-<a href="https://github.com/sabas0ba/typedsolid"><text x="330" y="200" font-size="11" fill="#111111" class="m">typedsolid</text></a>
-<a href="https://github.com/sabas0ba/stl-viewer"><text x="330" y="216" font-size="11" fill="#111111" class="m">stl-viewer</text></a>
-<a href="https://github.com/sabas0ba/tang_nano_9k_case"><text x="330" y="232" font-size="11" fill="#111111" class="m">tang_nano_9k_case</text></a>
-<a href="https://github.com/sabas0ba/tang_primer_20k_case"><text x="330" y="248" font-size="11" fill="#111111" class="m">tang_primer_20k_case</text></a>
+<a href="https://github.com/sabas0ba/stl-viewer"><text x="330" y="200" font-size="11" fill="#111111" class="m">stl-viewer</text></a>
+<a href="https://github.com/sabas0ba/tang_nano_9k_case"><text x="330" y="216" font-size="11" fill="#111111" class="m">tang_nano_9k_case</text></a>
+<a href="https://github.com/sabas0ba/tang_primer_20k_case"><text x="330" y="232" font-size="11" fill="#111111" class="m">tang_primer_20k_case</text></a>
 <line x1="440" y1="274" x2="440" y2="314" stroke="#111111" stroke-width="1.2"/>
 <line x1="435" y1="299" x2="445" y2="289" stroke="#111111" stroke-width="1"/>
-<text x="449" y="298" font-size="10" fill="#111111" class="m">6</text>
+<text x="449" y="298" font-size="10" fill="#111111" class="m">5</text>
 <rect x="604" y="124" width="240" height="150" fill="none" stroke="#111111" stroke-width="1.2"/>
 <text x="614" y="143" font-size="13" fill="#111111" font-weight="700">Compiler / Build</text>
 <text x="834" y="143" font-size="12" fill="#111111" class="m" font-weight="700" text-anchor="end">CC</text>
@@ -90,6 +89,6 @@
 <text x="440" y="582" font-size="10" fill="#5f6368" text-anchor="middle">Grouping: by GitHub topics, checked in the order VRChat, PCB/CAD, Compiler/Build, CPU/FPGA, Nix;</text>
 <text x="440" y="596" font-size="10" fill="#5f6368" text-anchor="middle">then Rust by primary language; everything else is a Utility.</text>
 <line x1="36" y1="620" x2="844" y2="620" stroke="#111111" stroke-width="1"/>
-<text x="36" y="636" font-size="10" fill="#5f6368">Drawn from public GitHub data as of 2026-12-20.</text>
+<text x="36" y="636" font-size="10" fill="#5f6368">Drawn from public GitHub data as of 2026-12-21.</text>
 <text x="844" y="636" font-size="10" fill="#5f6368" text-anchor="end">Page 2 of 5</text>
 </svg>

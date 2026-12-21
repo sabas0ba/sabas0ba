@@ -1,25 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" class="datasheet-page" width="880" height="790" viewBox="0 0 880 790" role="group" aria-label="SABAS0BA-36 — Datasheet cover: pin configuration and electrical characteristics">
-<title>SABAS0BA-36 — Datasheet cover: pin configuration and electrical characteristics</title>
+<svg xmlns="http://www.w3.org/2000/svg" class="datasheet-page" width="880" height="790" viewBox="0 0 880 790" role="group" aria-label="SABAS0BA-35 — Datasheet cover: pin configuration and electrical characteristics">
+<title>SABAS0BA-35 — Datasheet cover: pin configuration and electrical characteristics</title>
 <style>.datasheet-page text{font-family:'Helvetica Neue', Helvetica, Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif} .datasheet-page .m{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace}</style>
 <rect width="880" height="790" fill="#0d1117"/>
 <text x="36" y="38" font-size="14" fill="#e6edf3" font-weight="700">sabas0ba</text>
-<text x="844" y="38" font-size="14" fill="#e6edf3" class="m" font-weight="700" text-anchor="end">SABAS0BA-36</text>
+<text x="844" y="38" font-size="14" fill="#e6edf3" class="m" font-weight="700" text-anchor="end">SABAS0BA-35</text>
 <a href="https://github.com/sabas0ba"><text x="36" y="54" font-size="10" fill="#9ba4ae">github.com/sabas0ba</text></a>
-<text x="844" y="54" font-size="10" fill="#9ba4ae" class="m" text-anchor="end">SBVR-RSNX-36 – Rev. 2026.12.20</text>
+<text x="844" y="54" font-size="10" fill="#9ba4ae" class="m" text-anchor="end">SBVR-PYNX-35 – Rev. 2026.12.21</text>
 <line x1="36" y1="63" x2="844" y2="63" stroke="#e6edf3" stroke-width="2"/>
-<text x="36" y="112" font-size="34" fill="#e6edf3" class="m" font-weight="700">SABAS0BA-36</text>
+<text x="36" y="112" font-size="34" fill="#e6edf3" class="m" font-weight="700">SABAS0BA-35</text>
 <text x="36" y="138" font-size="16" fill="#e6edf3">mochimochi engineer</text>
-<text x="36" y="158" font-size="12" fill="#9ba4ae">36 public repositories in a SOIC-16 package, 6 functional blocks</text>
+<text x="36" y="158" font-size="12" fill="#9ba4ae">35 public repositories in a SOIC-16 package, 6 functional blocks</text>
 <line x1="36" y1="172" x2="844" y2="172" stroke="#3a414a" stroke-width="0.8"/>
 <text x="36" y="200" font-size="15" fill="#e6edf3" font-weight="700">1  Features</text>
 <text x="40" y="222" font-size="12" fill="#e6edf3">•</text>
-<text x="54" y="222" font-size="12" fill="#e6edf3">36 public repositories, 12 primary languages</text>
+<text x="54" y="222" font-size="12" fill="#e6edf3">35 public repositories, 12 primary languages</text>
 <text x="40" y="241" font-size="12" fill="#e6edf3">•</text>
-<text x="54" y="241" font-size="12" fill="#e6edf3">3488 commits since Jul 2026</text>
+<text x="54" y="241" font-size="12" fill="#e6edf3">3503 commits since Jul 2026</text>
 <text x="40" y="260" font-size="12" fill="#e6edf3">•</text>
-<text x="54" y="260" font-size="12" fill="#e6edf3">36 repositories active in that window</text>
+<text x="54" y="260" font-size="12" fill="#e6edf3">35 repositories active in that window</text>
 <text x="40" y="279" font-size="12" fill="#e6edf3">•</text>
-<text x="54" y="279" font-size="12" fill="#e6edf3">Primary language: Rust</text>
+<text x="54" y="279" font-size="12" fill="#e6edf3">Primary language: Python</text>
 <text x="40" y="298" font-size="12" fill="#e6edf3">•</text>
 <text x="54" y="298" font-size="12" fill="#e6edf3">Primary domain: VRChat</text>
 <text x="40" y="317" font-size="12" fill="#e6edf3">•</text>
@@ -28,7 +28,7 @@
 <text x="40" y="372" font-size="12" fill="#e6edf3">•</text>
 <text x="54" y="372" font-size="12" fill="#e6edf3">VRChat avatars, worlds and tooling (6)</text>
 <text x="40" y="391" font-size="12" fill="#e6edf3">•</text>
-<text x="54" y="391" font-size="12" fill="#e6edf3">Circuit boards, CAD and 3D printing (6)</text>
+<text x="54" y="391" font-size="12" fill="#e6edf3">Circuit boards, CAD and 3D printing (5)</text>
 <text x="40" y="410" font-size="12" fill="#e6edf3">•</text>
 <text x="54" y="410" font-size="12" fill="#e6edf3">Compilers and build systems (3)</text>
 <text x="40" y="429" font-size="12" fill="#e6edf3">•</text>
@@ -41,7 +41,7 @@
 <rect x="590" y="228" width="96" height="192" fill="none" stroke="#e6edf3" stroke-width="1.2"/>
 <path d="M 629 228 A 9 9 0 0 0 647 228" fill="none" stroke="#e6edf3" stroke-width="1" stroke-linejoin="miter"/>
 <circle cx="602" cy="240" r="3" fill="#e6edf3" stroke="#e6edf3" stroke-width="1"/>
-<text x="638" y="324" font-size="12" class="m" font-weight="700" fill="#e6edf3" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 638 324)">SABAS0BA-36</text>
+<text x="638" y="324" font-size="12" class="m" font-weight="700" fill="#e6edf3" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 638 324)">SABAS0BA-35</text>
 <rect x="574" y="244" width="16" height="6" fill="none" stroke="#e6edf3" stroke-width="1"/>
 <a href="https://github.com/sabas0ba/stone"><text x="568" y="251" font-size="10.5" fill="#e6edf3" class="m" text-anchor="end">stone</text></a>
 <text x="598" y="251" font-size="9" fill="#9ba4ae">1</text>
@@ -105,7 +105,7 @@
 <text x="238" y="581" font-size="11" fill="#e6edf3">N<tspan baseline-shift="sub" font-size="70%">REPO</tspan></text>
 <text x="312" y="581" font-size="11" fill="#e6edf3">forks excluded</text>
 <text x="578" y="581" font-size="11" fill="#e6edf3" text-anchor="end">–</text>
-<text x="636" y="581" font-size="11" fill="#e6edf3" text-anchor="end">36</text>
+<text x="636" y="581" font-size="11" fill="#e6edf3" text-anchor="end">35</text>
 <text x="694" y="581" font-size="11" fill="#e6edf3" text-anchor="end">–</text>
 <text x="706" y="581" font-size="11" fill="#e6edf3">repos</text>
 <line x1="36" y1="588" x2="844" y2="588" stroke="#3a414a" stroke-width="0.8"/>
@@ -118,10 +118,10 @@
 <text x="706" y="603" font-size="11" fill="#e6edf3">languages</text>
 <line x1="36" y1="610" x2="844" y2="610" stroke="#3a414a" stroke-width="0.8"/>
 <text x="42" y="625" font-size="11" fill="#e6edf3">Primary language share</text>
-<text x="238" y="625" font-size="11" fill="#e6edf3">η<tspan baseline-shift="sub" font-size="70%">RS</tspan></text>
-<text x="312" y="625" font-size="11" fill="#e6edf3">Rust, by repository</text>
+<text x="238" y="625" font-size="11" fill="#e6edf3">η<tspan baseline-shift="sub" font-size="70%">PY</tspan></text>
+<text x="312" y="625" font-size="11" fill="#e6edf3">Python, by repository</text>
 <text x="578" y="625" font-size="11" fill="#e6edf3" text-anchor="end">–</text>
-<text x="636" y="625" font-size="11" fill="#e6edf3" text-anchor="end">19.4</text>
+<text x="636" y="625" font-size="11" fill="#e6edf3" text-anchor="end">20.0</text>
 <text x="694" y="625" font-size="11" fill="#e6edf3" text-anchor="end">–</text>
 <text x="706" y="625" font-size="11" fill="#e6edf3">%</text>
 <line x1="36" y1="632" x2="844" y2="632" stroke="#3a414a" stroke-width="0.8"/>
@@ -129,7 +129,7 @@
 <text x="238" y="647" font-size="11" fill="#e6edf3">f<tspan baseline-shift="sub" font-size="70%">C</tspan></text>
 <text x="312" y="647" font-size="11" fill="#e6edf3">Jul 2026 – Dec 2026</text>
 <text x="578" y="647" font-size="11" fill="#e6edf3" text-anchor="end">101</text>
-<text x="636" y="647" font-size="11" fill="#e6edf3" text-anchor="end">511</text>
+<text x="636" y="647" font-size="11" fill="#e6edf3" text-anchor="end">504</text>
 <text x="694" y="647" font-size="11" fill="#e6edf3" text-anchor="end">1608</text>
 <text x="706" y="647" font-size="11" fill="#e6edf3">commits/mo</text>
 <line x1="36" y1="654" x2="844" y2="654" stroke="#3a414a" stroke-width="0.8"/>
@@ -137,28 +137,28 @@
 <text x="238" y="669" font-size="11" fill="#e6edf3">N<tspan baseline-shift="sub" font-size="70%">ACT</tspan></text>
 <text x="312" y="669" font-size="11" fill="#e6edf3">per month, same window</text>
 <text x="578" y="669" font-size="11" fill="#e6edf3" text-anchor="end">5</text>
-<text x="636" y="669" font-size="11" fill="#e6edf3" text-anchor="end">13.5</text>
+<text x="636" y="669" font-size="11" fill="#e6edf3" text-anchor="end">13</text>
 <text x="694" y="669" font-size="11" fill="#e6edf3" text-anchor="end">24</text>
 <text x="706" y="669" font-size="11" fill="#e6edf3">repos</text>
 <line x1="36" y1="676" x2="844" y2="676" stroke="#3a414a" stroke-width="0.8"/>
 <text x="42" y="691" font-size="11" fill="#e6edf3">Repository age</text>
 <text x="238" y="691" font-size="11" fill="#e6edf3">t<tspan baseline-shift="sub" font-size="70%">AGE</tspan></text>
-<text x="312" y="691" font-size="11" fill="#e6edf3">at 2026-12-20</text>
-<text x="578" y="691" font-size="11" fill="#e6edf3" text-anchor="end">21</text>
-<text x="636" y="691" font-size="11" fill="#e6edf3" text-anchor="end">130.5</text>
-<text x="694" y="691" font-size="11" fill="#e6edf3" text-anchor="end">153</text>
+<text x="312" y="691" font-size="11" fill="#e6edf3">at 2026-12-21</text>
+<text x="578" y="691" font-size="11" fill="#e6edf3" text-anchor="end">22</text>
+<text x="636" y="691" font-size="11" fill="#e6edf3" text-anchor="end">132</text>
+<text x="694" y="691" font-size="11" fill="#e6edf3" text-anchor="end">154</text>
 <text x="706" y="691" font-size="11" fill="#e6edf3">days</text>
 <line x1="36" y1="698" x2="844" y2="698" stroke="#3a414a" stroke-width="0.8"/>
 <text x="42" y="713" font-size="11" fill="#e6edf3">Topics per repository</text>
 <text x="238" y="713" font-size="11" fill="#e6edf3">N<tspan baseline-shift="sub" font-size="70%">TOP</tspan></text>
 <text x="312" y="713" font-size="11" fill="#e6edf3">GitHub topics</text>
 <text x="578" y="713" font-size="11" fill="#e6edf3" text-anchor="end">0</text>
-<text x="636" y="713" font-size="11" fill="#e6edf3" text-anchor="end">3.5</text>
+<text x="636" y="713" font-size="11" fill="#e6edf3" text-anchor="end">4</text>
 <text x="694" y="713" font-size="11" fill="#e6edf3" text-anchor="end">7</text>
 <text x="706" y="713" font-size="11" fill="#e6edf3">topics</text>
 <line x1="36" y1="720" x2="844" y2="720" stroke="#e6edf3" stroke-width="1.5"/>
 <text x="36" y="738" font-size="10" fill="#9ba4ae">Commits are counted on each default branch; commits by bots are excluded. TYP is the median.</text>
 <line x1="36" y1="760" x2="844" y2="760" stroke="#e6edf3" stroke-width="1"/>
-<text x="36" y="776" font-size="10" fill="#9ba4ae">Drawn from public GitHub data as of 2026-12-20.</text>
+<text x="36" y="776" font-size="10" fill="#9ba4ae">Drawn from public GitHub data as of 2026-12-21.</text>
 <text x="844" y="776" font-size="10" fill="#9ba4ae" text-anchor="end">Page 1 of 5</text>
 </svg>
