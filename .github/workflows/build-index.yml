@@ -80,11 +80,13 @@ jobs:
       # Datasheet pages read each repository's history with git, so this step
       # needs only the search API from the token. It runs before the index,
       # because docs/index.html shows the pages that exist in docs/datasheet.
+      # The same figures go into the README as a Markdown register map, since
+      # GitHub shows an SVG in a README only as an image.
       - name: Generate datasheet
         env:
           GITHUB_TOKEN: ${{ github.token }}
           OWNER: ${{ github.repository_owner }}
-        run: python scripts/build_datasheet.py "$OWNER" --tagline "mochimochi engineer" --out docs/datasheet
+        run: python scripts/build_datasheet.py "$OWNER" --tagline "mochimochi engineer" --out docs/datasheet --readme README.md
       - name: Generate index
         env:
           GITHUB_TOKEN: ${{ github.token }}
