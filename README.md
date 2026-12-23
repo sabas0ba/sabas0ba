@@ -3,20 +3,20 @@
 <!-- REGMAP:START -->
 ### Register map
 
-<sub>SBVR-PYNX-35 · base <code>0x4000_0000</code> · as of 2026-12-22</sub>
+<sub>SBVR-PYNX-35 · base <code>0x4000_0000</code> · as of 2026-12-23</sub>
 
 ```text
-STATUS @ 0x4000_0000                        = 0x230E_1007
+STATUS @ 0x4000_0000                        = 0x230E_1008
  31         24 23         16 15          8 7           0
 ┌─────────────┬─────────────┬─────────────┬─────────────┐
 │    REPOS    │   RUNNING   │    ISSUES   │     PRS     │
-│  35 (0x23)  │  14 (0x0E)  │  16 (0x10)  │   7 (0x07)  │
+│  35 (0x23)  │  14 (0x0E)  │  16 (0x10)  │   8 (0x08)  │
 └─────────────┴─────────────┴─────────────┴─────────────┘
 ```
 
 | Offset | Register | Value | Description |
 | --- | --- | --- | --- |
-| `0x000` | `STATUS` | `0x230E_1007` | Repositories, running repositories, open issues and pull requests |
+| `0x000` | `STATUS` | `0x230E_1008` | Repositories, running repositories, open issues and pull requests |
 | `0x004` | `VR` | `0x0000_0001` | VRChat avatars, worlds and tooling |
 | `0x008` | `CD` | `0x0000_0013` | Circuit boards, CAD and 3D printing |
 | `0x00C` | `CC` | `0x0000_0005` | Compilers and build systems |

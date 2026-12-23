@@ -5,7 +5,7 @@
 <text x="36" y="38" font-size="14" fill="#e6edf3" font-weight="700">sabas0ba</text>
 <text x="844" y="38" font-size="14" fill="#e6edf3" class="m" font-weight="700" text-anchor="end">SABAS0BA-35</text>
 <a href="https://github.com/sabas0ba"><text x="36" y="54" font-size="10" fill="#9ba4ae">github.com/sabas0ba</text></a>
-<text x="844" y="54" font-size="10" fill="#9ba4ae" class="m" text-anchor="end">SBVR-PYNX-35 – Rev. 2026.12.21</text>
+<text x="844" y="54" font-size="10" fill="#9ba4ae" class="m" text-anchor="end">SBVR-PYNX-35 – Rev. 2026.12.23</text>
 <line x1="36" y1="63" x2="844" y2="63" stroke="#e6edf3" stroke-width="2"/>
 <text x="36" y="92" font-size="15" fill="#e6edf3" font-weight="700">6  Timing Diagram</text>
 <text x="36" y="114" font-size="11" fill="#9ba4ae">Monthly commit activity. High: at least one commit that month; the figure in a pulse is the commit count.</text>
@@ -18,22 +18,22 @@
 <text x="526" y="149" font-size="11" fill="#e6edf3" class="m" text-anchor="middle">t<tspan baseline-shift="sub" font-size="70%">WIN</tspan> = 6 mo</text>
 <text x="196" y="180" font-size="11" fill="#e6edf3" class="m" font-weight="700" text-anchor="end">CLK (1/month)</text>
 <path d="M 208 182 L 210 170 L 261 170 L 263 182 L 314 182 L 316 170 L 367 170 L 369 182 L 420 182 L 422 170 L 473 170 L 475 182 L 526 182 L 528 170 L 579 170 L 581 182 L 632 182 L 634 170 L 685 170 L 687 182 L 738 182 L 740 170 L 791 170 L 793 182 L 844 182" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linejoin="miter"/>
-<a href="https://github.com/sabas0ba/stone"><text x="196" y="210" font-size="11" fill="#e6edf3" class="m" text-anchor="end">stone</text></a>
-<text x="262" y="211" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">90</text>
-<text x="368" y="211" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">327</text>
-<text x="474" y="211" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">91</text>
-<text x="580" y="211" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">84</text>
-<text x="792" y="211" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">80</text>
-<path d="M 208 200 L 314 200 L 420 200 L 526 200 L 632 200 L 635 212 L 738 212 L 741 200 L 844 200" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linejoin="miter"/>
+<a href="https://github.com/sabas0ba/sabas0ba"><text x="196" y="210" font-size="11" fill="#e6edf3" class="m" text-anchor="end">sabas0ba</text></a>
+<text x="262" y="211" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">12</text>
+<text x="368" y="211" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">23</text>
+<text x="792" y="211" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">8</text>
+<path d="M 208 200 L 314 200 L 420 200 L 423 212 L 526 212 L 632 212 L 738 212 L 741 200 L 844 200" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linejoin="miter"/>
 <a href="https://github.com/sabas0ba/nixos-config"><text x="196" y="234" font-size="11" fill="#e6edf3" class="m" text-anchor="end">nixos-config</text></a>
 <text x="686" y="235" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">94</text>
-<text x="792" y="235" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">78</text>
+<text x="792" y="235" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">94</text>
 <path d="M 208 236 L 314 236 L 420 236 L 526 236 L 632 236 L 635 224 L 738 224 L 844 224" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linejoin="miter"/>
-<a href="https://github.com/sabas0ba/sabas0ba"><text x="196" y="258" font-size="11" fill="#e6edf3" class="m" text-anchor="end">sabas0ba</text></a>
-<text x="262" y="259" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">12</text>
-<text x="368" y="259" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">23</text>
-<text x="792" y="259" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">6</text>
-<path d="M 208 248 L 314 248 L 420 248 L 423 260 L 526 260 L 632 260 L 738 260 L 741 248 L 844 248" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linejoin="miter"/>
+<a href="https://github.com/sabas0ba/stone"><text x="196" y="258" font-size="11" fill="#e6edf3" class="m" text-anchor="end">stone</text></a>
+<text x="262" y="259" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">90</text>
+<text x="368" y="259" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">327</text>
+<text x="474" y="259" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">91</text>
+<text x="580" y="259" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">84</text>
+<text x="792" y="259" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">84</text>
+<path d="M 208 248 L 314 248 L 420 248 L 526 248 L 632 248 L 635 260 L 738 260 L 741 248 L 844 248" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linejoin="miter"/>
 <a href="https://github.com/sabas0ba/easyfbt"><text x="196" y="282" font-size="11" fill="#e6edf3" class="m" text-anchor="end">easyfbt</text></a>
 <text x="368" y="283" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">12</text>
 <text x="792" y="283" font-size="9" fill="#9ba4ae" class="m" text-anchor="middle">4</text>
@@ -191,6 +191,6 @@
 <text x="791" y="1054" font-size="10" fill="#e6edf3" text-anchor="middle">Dec</text>
 <text x="440" y="1090" font-size="11" fill="#9ba4ae" text-anchor="middle">Figure 6-1. Default branches, bot commits excluded, most recently active first.</text>
 <line x1="36" y1="1122" x2="844" y2="1122" stroke="#e6edf3" stroke-width="1"/>
-<text x="36" y="1138" font-size="10" fill="#9ba4ae">Drawn from public GitHub data as of 2026-12-21.</text>
+<text x="36" y="1138" font-size="10" fill="#9ba4ae">Drawn from public GitHub data as of 2026-12-23.</text>
 <text x="844" y="1138" font-size="10" fill="#9ba4ae" text-anchor="end">Page 3 of 5</text>
 </svg>

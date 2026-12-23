@@ -5,7 +5,7 @@
 <text x="36" y="38" font-size="14" fill="#e6edf3" font-weight="700">sabas0ba</text>
 <text x="844" y="38" font-size="14" fill="#e6edf3" class="m" font-weight="700" text-anchor="end">SABAS0BA-35</text>
 <a href="https://github.com/sabas0ba"><text x="36" y="54" font-size="10" fill="#9ba4ae">github.com/sabas0ba</text></a>
-<text x="844" y="54" font-size="10" fill="#9ba4ae" class="m" text-anchor="end">SBVR-PYNX-35 – Rev. 2026.12.21</text>
+<text x="844" y="54" font-size="10" fill="#9ba4ae" class="m" text-anchor="end">SBVR-PYNX-35 – Rev. 2026.12.23</text>
 <line x1="36" y1="63" x2="844" y2="63" stroke="#e6edf3" stroke-width="2"/>
 <text x="36" y="92" font-size="15" fill="#e6edf3" font-weight="700">5  Functional Block Diagram</text>
 <rect x="36" y="124" width="240" height="150" fill="none" stroke="#e6edf3" stroke-width="1.2"/>
@@ -84,11 +84,11 @@
 <path d="M 50 308 L 36 318 L 50 328" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linejoin="miter"/>
 <path d="M 830 308 L 844 318 L 830 328" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linejoin="miter"/>
 <text x="582" y="306" font-size="11" fill="#e6edf3" class="m" font-weight="700" text-anchor="middle">NIX ENV BUS</text>
-<text x="582" y="340" font-size="10.5" fill="#9ba4ae" class="m" text-anchor="middle">dotfiles · nixos-config</text>
+<text x="582" y="340" font-size="10.5" fill="#9ba4ae" class="m" text-anchor="middle">nixos-config · dotfiles</text>
 <text x="440" y="562" font-size="11" fill="#9ba4ae" text-anchor="middle">Figure 5-1. Repositories grouped by domain; the number on each link is its width.</text>
 <text x="440" y="582" font-size="10" fill="#9ba4ae" text-anchor="middle">Grouping: by GitHub topics, checked in the order VRChat, PCB/CAD, Compiler/Build, CPU/FPGA, Nix;</text>
 <text x="440" y="596" font-size="10" fill="#9ba4ae" text-anchor="middle">then Rust by primary language; everything else is a Utility.</text>
 <line x1="36" y1="620" x2="844" y2="620" stroke="#e6edf3" stroke-width="1"/>
-<text x="36" y="636" font-size="10" fill="#9ba4ae">Drawn from public GitHub data as of 2026-12-21.</text>
+<text x="36" y="636" font-size="10" fill="#9ba4ae">Drawn from public GitHub data as of 2026-12-23.</text>
 <text x="844" y="636" font-size="10" fill="#9ba4ae" text-anchor="end">Page 2 of 5</text>
 </svg>
