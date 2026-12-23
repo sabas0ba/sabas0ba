@@ -3,7 +3,7 @@
 
 The account is treated as one device, ``<OWNER>-<N>``, where N is the number of
 public, non-fork repositories. Five SVG pages are written, each in a light and
-a dark variant, for the profile README to embed with ``<picture>``:
+a dark variant, for the GitHub Pages site to embed:
 
 1. ``cover``    — part number, features, SOIC pin configuration (one pin per
                   repository) and an electrical characteristics table
@@ -19,6 +19,10 @@ Sources:
   API (``search/repositories`` and ``search/issues``)
 - commit history: a commits-only clone (``--filter=tree:0``) of each
   repository's default branch, read with ``git log``
+
+With ``--readme``, the same figures are also written into the profile README
+as a register map in plain Markdown (see ``regmap``), because GitHub shows an
+SVG in a README only as an image.
 
 Every figure on the pages is computed from those sources; nothing is typed in
 by hand. Only the Python standard library is used. Network access is confined
@@ -1251,6 +1255,9 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     parser.add_argument("--out", type=Path, default=Path("docs/datasheet"),
                         help="output directory (default: docs/datasheet)")
     parser.add_argument("--tagline", default="", help="one line under the part number")
+    parser.add_argument("--readme", type=Path,
+                        help="also write the register map between the REGMAP "
+                             "markers of this README")
     parser.add_argument("--token", default=os.environ.get("GITHUB_TOKEN"),
                         help="GitHub token (default: $GITHUB_TOKEN)")
     args = parser.parse_args(argv)
@@ -1259,9 +1266,23 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     except (urllib.error.URLError, ValueError, OSError, RuntimeError) as exc:
         print(f"error: {exc}", file=sys.stderr)
         return 1
+    figures = compute_figures(source)
+    section = None
+    if args.readme:
+        import regmap  # imported here: regmap itself imports this module
+
+        try:
+            readme = args.readme.read_text(encoding="utf-8")
+            section = regmap.replace_section(readme, regmap.render_regmap(source, figures))
+        except (OSError, ValueError) as exc:
+            print(f"error: {exc}", file=sys.stderr)
+            return 1
     write_pages(render_all(source), args.out)
     print(f"wrote {len(PAGES) * len(THEMES)} pages for {len(source.repos)} repositories "
           f"to {args.out}")
+    if section is not None:
+        args.readme.write_text(section, encoding="utf-8")
+        print(f"wrote the register map to {args.readme}")
     return 0
 
 
