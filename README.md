@@ -3,22 +3,22 @@
 <!-- REGMAP:START -->
 ### Register map
 
-<sub>SBVR-PYNX-35 · base <code>0x4000_0000</code> · as of 2026-12-23</sub>
+<sub>SBVR-RSNX-36 · base <code>0x4000_0000</code> · as of 2026-12-28</sub>
 
 ```text
-STATUS @ 0x4000_0000                        = 0x230E_1008
+STATUS @ 0x4000_0000                        = 0x240F_101F
  31         24 23         16 15          8 7           0
 ┌─────────────┬─────────────┬─────────────┬─────────────┐
 │    REPOS    │   RUNNING   │    ISSUES   │     PRS     │
-│  35 (0x23)  │  14 (0x0E)  │  16 (0x10)  │   8 (0x08)  │
+│  36 (0x24)  │  15 (0x0F)  │  16 (0x10)  │  31 (0x1F)  │
 └─────────────┴─────────────┴─────────────┴─────────────┘
 ```
 
 | Offset | Register | Value | Description |
 | --- | --- | --- | --- |
-| `0x000` | `STATUS` | `0x230E_1008` | Repositories, running repositories, open issues and pull requests |
+| `0x000` | `STATUS` | `0x240F_101F` | Repositories, running repositories, open issues and pull requests |
 | `0x004` | `VR` | `0x0000_0001` | VRChat avatars, worlds and tooling |
-| `0x008` | `CD` | `0x0000_0013` | Circuit boards, CAD and 3D printing |
+| `0x008` | `CD` | `0x0000_0027` | Circuit boards, CAD and 3D printing |
 | `0x00C` | `CC` | `0x0000_0005` | Compilers and build systems |
 | `0x010` | `RV` | `0x0000_0002` | CPU cores, emulators and FPGA |
 | `0x014` | `NX` | `0x0000_0003` | Reproducible Nix environments |
@@ -42,15 +42,16 @@ Each field is one repository. It reads 1 when the repository had a commit in the
 </details>
 
 <details>
-<summary><code>0x008 CD</code> · PCB / CAD · 5 fields</summary>
+<summary><code>0x008 CD</code> · PCB / CAD · 6 fields</summary>
 
 | Bits | Field | Access | Value | Description |
 | --- | --- | --- | --- | --- |
 | `[0]` | [kicad\_skills](https://github.com/sabas0ba/kicad_skills) | RW | 1 | Container-based toolkit for circuit design: datasheets, SPICE simulation and KiCad review |
 | `[1]` | [printables](https://github.com/sabas0ba/printables) | RW | 1 | 3D printable props |
-| `[2]` | [stl-viewer](https://github.com/sabas0ba/stl-viewer) | RW | 0 | Single-file offline STL viewer with 1:1 scale PDF drawing export |
-| `[3]` | [tang\_nano\_9k\_case](https://github.com/sabas0ba/tang_nano_9k_case) | RW | 0 | Housing for Sipeed Tang Nano 9K |
-| `[4]` | [tang\_primer\_20k\_case](https://github.com/sabas0ba/tang_primer_20k_case) | RW | 1 | Housing for Sipeed Tang Primer 20K |
+| `[2]` | [typedsolid](https://github.com/sabas0ba/typedsolid) | RW | 1 | A solid modeling infrastructure with semantic information and design/manufacturing rules. |
+| `[3]` | [stl-viewer](https://github.com/sabas0ba/stl-viewer) | RW | 0 | Single-file offline STL viewer with 1:1 scale PDF drawing export |
+| `[4]` | [tang\_nano\_9k\_case](https://github.com/sabas0ba/tang_nano_9k_case) | RW | 0 | Housing for Sipeed Tang Nano 9K |
+| `[5]` | [tang\_primer\_20k\_case](https://github.com/sabas0ba/tang_primer_20k_case) | RW | 1 | Housing for Sipeed Tang Primer 20K |
 
 </details>
 
@@ -122,6 +123,8 @@ Each field is one repository. It reads 1 when the repository had a commit in the
 mochimochi engineer. here are my hobby works:
 
 <!-- INDEX:START -->
+- **[typedsolid](https://github.com/sabas0ba/typedsolid)** · [pages](https://sabas0ba.github.io/typedsolid/) · <sub>2026-12-27</sub><br>
+  A solid modeling infrastructure with semantic information and design/manufacturing rules.
 - **[dev-trend](https://github.com/sabas0ba/dev-trend)** · [pages](https://sabas0ba.github.io/dev-trend-example/) · <sub>2026-12-13</sub><br>
   Repository trendind viewer
 - **[dev-trend-example](https://github.com/sabas0ba/dev-trend-example)** · [pages](https://sabas0ba.github.io/dev-trend-example/) · <sub>2026-12-12</sub><br>
